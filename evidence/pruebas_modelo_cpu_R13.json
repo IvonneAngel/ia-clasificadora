@@ -1,0 +1,153 @@
+{
+  "scope": "CPU, software sólo, pesos reales verificados; entrada sintética aleatoria sin etiquetas, no mide exactitud o tiempo de cámara/ESP32.",
+  "checkpoint_sha256": "ca01ca5b65e387638b74a0a20fab4db5cd3e96205f5244124bcff1de366c1516",
+  "checkpoint_bytes": 192603,
+  "parameters": 37585,
+  "weight_storage_bytes": 157772,
+  "strict_load": true,
+  "pytorch": "2.7.0+cpu",
+  "python": "3.12.16",
+  "cpu": "x86_64",
+  "threads": 2,
+  "scenarios": {
+    "normal": {
+      "count": 128,
+      "finite_logits": true,
+      "repeat_exact": true,
+      "prob_sum_valid": true,
+      "visible": 128,
+      "decisions": [
+        0,
+        0,
+        128
+      ]
+    },
+    "atenuada": {
+      "count": 128,
+      "finite_logits": true,
+      "repeat_exact": true,
+      "prob_sum_valid": true,
+      "visible": 128,
+      "decisions": [
+        0,
+        0,
+        128
+      ]
+    },
+    "sombra_lateral": {
+      "count": 128,
+      "finite_logits": true,
+      "repeat_exact": true,
+      "prob_sum_valid": true,
+      "visible": 128,
+      "decisions": [
+        0,
+        0,
+        128
+      ]
+    },
+    "tinte_calido": {
+      "count": 128,
+      "finite_logits": true,
+      "repeat_exact": true,
+      "prob_sum_valid": true,
+      "visible": 128,
+      "decisions": [
+        0,
+        0,
+        128
+      ]
+    },
+    "sin_luz_visible": {
+      "count": 128,
+      "finite_logits": true,
+      "repeat_exact": true,
+      "prob_sum_valid": true,
+      "visible": 0,
+      "decisions": [
+        0,
+        0,
+        128
+      ]
+    }
+  },
+  "threshold_logic_expected_and_actual": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    2
+  ],
+  "preprocessing": [
+    {
+      "mode": "RGB",
+      "size": [
+        192,
+        108
+      ],
+      "result": [
+        3,
+        96,
+        96
+      ]
+    },
+    {
+      "mode": "L",
+      "size": [
+        45,
+        91
+      ],
+      "result": [
+        3,
+        96,
+        96
+      ]
+    },
+    {
+      "mode": "RGBA",
+      "size": [
+        100,
+        200
+      ],
+      "result": [
+        3,
+        96,
+        96
+      ]
+    },
+    {
+      "mode": "RGB",
+      "size": [
+        1,
+        1
+      ],
+      "result": [
+        3,
+        96,
+        96
+      ]
+    },
+    {
+      "mode": "RGB",
+      "size": [
+        96,
+        96
+      ],
+      "result": [
+        3,
+        96,
+        96
+      ]
+    }
+  ],
+  "latency_ms": {
+    "p50": 2.1576,
+    "p95": 3.4186,
+    "p99": 9.987,
+    "min": 1.7239,
+    "max": 13.9091,
+    "samples": 300,
+    "warmup": 40
+  }
+}

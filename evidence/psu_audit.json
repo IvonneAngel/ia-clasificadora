@@ -1,0 +1,12 @@
+{
+  "removed": {
+    "('psu', 'exact')": 5095,
+    "('psu', 'visually_close', 'old-test')": 32,
+    "('psu', 'visually_close', 'old-train')": 182,
+    "('psu', 'visually_close', 'old-cal')": 1,
+    "('psu', 'visually_close', 'new-train')": 32,
+    "('psu', 'visually_close', 'old-val')": 1
+  },
+  "training_new": 3044,
+  "test_new": 0
+}

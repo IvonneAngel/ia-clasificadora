@@ -1,0 +1,5 @@
+condicion,clase,threshold,precision,predicciones,fotos_unicas,acepta
+normal,Orgánico,0.87,0.9404761791229248,84,84,True
+normal,Inorgánico,0.77,0.9428571462631226,280,280,True
+degraded,Orgánico,0.94,0.9692307710647583,130,65,True
+degraded,Inorgánico,0.91,0.980322003364563,559,225,True

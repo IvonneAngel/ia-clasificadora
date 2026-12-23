@@ -1,0 +1,88 @@
+particion,fuente,etiqueta_original,clase,imagenes
+train,RealWaste,Food Organics,Orgánico,275
+train,RealWaste,Glass,Inorgánico,278
+train,RealWaste,Metal,Inorgánico,514
+train,RealWaste,Plastic,Inorgánico,606
+train,RealWaste,Vegetation,Orgánico,288
+train,AlphaTrash,general,Retener,467
+train,AlphaTrash,metal,Inorgánico,290
+train,AlphaTrash,organic,Orgánico,292
+train,AlphaTrash,paper,Inorgánico,344
+train,AlphaTrash,plastic,Inorgánico,596
+train,Garbage Dataset PSU,bandeja o mezcla revisada,Retener,330
+train,Garbage Dataset PSU,restos revisados,Orgánico,70
+train,Garbage Dataset PSU,Foam,Inorgánico,717
+train,Garbage Dataset PSU,Plastic,Inorgánico,1929
+train,Garbage Dataset PSU,Glass,Inorgánico,499
+train,Garbage Dataset PSU,Cardboard,Inorgánico,453
+train,Garbage Dataset PSU,Metal,Inorgánico,596
+train,Garbage Dataset PSU,Paper-Other,Inorgánico,411
+train,Garbage Dataset PSU,Paper-White,Inorgánico,333
+train,Garbage Dataset PSU,Paper-Milk_Carton,Inorgánico,148
+train,Garbage Dataset GD,cardboard,Inorgánico,1028
+train,Garbage Dataset GD,glass,Inorgánico,1314
+train,Garbage Dataset GD,metal,Inorgánico,751
+train,Garbage Dataset GD,paper,Inorgánico,1128
+train,Garbage Dataset GD,plastic,Inorgánico,1260
+train,TrashIVL,glass,Inorgánico,1392
+train,TrashIVL,metal,Inorgánico,980
+train,TrashIVL,paper,Inorgánico,1051
+train,TrashIVL,plastic,Inorgánico,1738
+train,Garbage Dataset PSU expansión,cardboard,Inorgánico,58
+train,Garbage Dataset PSU expansión,foam,Inorgánico,114
+train,Garbage Dataset PSU expansión,glass,Inorgánico,83
+train,Garbage Dataset PSU expansión,metal,Inorgánico,96
+train,Garbage Dataset PSU expansión,paper-milk_carton,Inorgánico,8
+train,Garbage Dataset PSU expansión,paper-other,Inorgánico,80
+train,Garbage Dataset PSU expansión,paper-white,Inorgánico,40
+train,Garbage Dataset PSU expansión,plastic,Inorgánico,2565
+val,RealWaste,Food Organics,Orgánico,48
+val,RealWaste,Glass,Inorgánico,53
+val,RealWaste,Metal,Inorgánico,95
+val,RealWaste,Plastic,Inorgánico,112
+val,RealWaste,Vegetation,Orgánico,55
+val,AlphaTrash,general,Retener,73
+val,AlphaTrash,metal,Inorgánico,34
+val,AlphaTrash,organic,Orgánico,52
+val,AlphaTrash,paper,Inorgánico,48
+val,AlphaTrash,plastic,Inorgánico,88
+cal,RealWaste,Food Organics,Orgánico,40
+cal,RealWaste,Glass,Inorgánico,40
+cal,RealWaste,Metal,Inorgánico,78
+cal,RealWaste,Plastic,Inorgánico,90
+cal,RealWaste,Vegetation,Orgánico,40
+cal,AlphaTrash,general,Retener,55
+cal,AlphaTrash,metal,Inorgánico,40
+cal,AlphaTrash,organic,Orgánico,36
+cal,AlphaTrash,paper,Inorgánico,43
+cal,AlphaTrash,plastic,Inorgánico,75
+test,RealWaste,Food Organics,Orgánico,48
+test,RealWaste,Glass,Inorgánico,48
+test,RealWaste,Metal,Inorgánico,96
+test,RealWaste,Plastic,Inorgánico,112
+test,RealWaste,Vegetation,Orgánico,53
+test,AlphaTrash,general,Retener,141
+test,AlphaTrash,metal,Inorgánico,114
+test,AlphaTrash,organic,Orgánico,92
+test,AlphaTrash,paper,Inorgánico,111
+test,AlphaTrash,plastic,Inorgánico,197
+test,Garbage Dataset PSU,restos revisados,Orgánico,18
+test,Garbage Dataset PSU,bandeja o mezcla revisada,Retener,54
+test,Garbage Dataset PSU,cáscara exploratoria,Orgánico,11
+test,Garbage Dataset PSU,Foam,Inorgánico,48
+test,Garbage Dataset PSU,Plastic,Inorgánico,48
+test,Garbage Dataset PSU,Glass,Inorgánico,48
+test,Garbage Dataset PSU,Cardboard,Inorgánico,48
+test,Garbage Dataset PSU,Metal,Inorgánico,48
+test,Garbage Dataset PSU,Paper-Other,Inorgánico,48
+test,Garbage Dataset PSU,Paper-White,Inorgánico,47
+test,Garbage Dataset PSU,Paper-Milk_Carton,Inorgánico,48
+test,Garbage Dataset GD,cardboard,Inorgánico,71
+test,Garbage Dataset GD,glass,Inorgánico,58
+test,Garbage Dataset GD,metal,Inorgánico,50
+test,Garbage Dataset GD,paper,Inorgánico,66
+test,Garbage Dataset GD,plastic,Inorgánico,72
+test,TrashIVL,glass,Inorgánico,65
+test,TrashIVL,metal,Inorgánico,66
+test,TrashIVL,paper,Inorgánico,57
+test,TrashIVL,plastic,Inorgánico,118

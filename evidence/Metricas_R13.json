@@ -1,0 +1,1653 @@
+{
+  "training": [
+    {
+      "epoch": 1,
+      "total_views": 46244,
+      "unique_inputs": 23122,
+      "loss": 0.6126380164816495,
+      "macro_val": 0.6455105394124985,
+      "alpha_organic_raw": 0.8461538553237915,
+      "grade": 0.6729478321969509,
+      "seconds": 1.2452900239998144
+    },
+    {
+      "epoch": 2,
+      "total_views": 46244,
+      "unique_inputs": 23122,
+      "loss": 0.5924916714468523,
+      "macro_val": 0.6637982428073883,
+      "alpha_organic_raw": 0.8461538553237915,
+      "grade": 0.6850192940235138,
+      "seconds": 1.403177741000036
+    },
+    {
+      "epoch": 3,
+      "total_views": 46244,
+      "unique_inputs": 23122,
+      "loss": 0.5824808282749472,
+      "macro_val": 0.6650837361812592,
+      "alpha_organic_raw": 0.8461538553237915,
+      "grade": 0.6875454610586167,
+      "seconds": 1.3421790340000825
+    },
+    {
+      "epoch": 4,
+      "total_views": 46244,
+      "unique_inputs": 23122,
+      "loss": 0.576891616449545,
+      "macro_val": 0.6678888996442159,
+      "alpha_organic_raw": 0.8461538553237915,
+      "grade": 0.6877600341041883,
+      "seconds": 1.2121780209999997
+    }
+  ],
+  "counts": {
+    "train": 23122,
+    "val": 658,
+    "cal": 537,
+    "test": 2101
+  },
+  "inventory": {
+    "train": {
+      "RealWaste / Food Organics": 275,
+      "RealWaste / Glass": 278,
+      "RealWaste / Metal": 514,
+      "RealWaste / Plastic": 606,
+      "RealWaste / Vegetation": 288,
+      "AlphaTrash / general": 467,
+      "AlphaTrash / metal": 290,
+      "AlphaTrash / organic": 292,
+      "AlphaTrash / paper": 344,
+      "AlphaTrash / plastic": 596,
+      "Garbage Dataset PSU / bandeja o mezcla revisada": 330,
+      "Garbage Dataset PSU / restos revisados": 70,
+      "Garbage Dataset PSU / Foam": 717,
+      "Garbage Dataset PSU / Plastic": 1929,
+      "Garbage Dataset PSU / Glass": 499,
+      "Garbage Dataset PSU / Cardboard": 453,
+      "Garbage Dataset PSU / Metal": 596,
+      "Garbage Dataset PSU / Paper-Other": 411,
+      "Garbage Dataset PSU / Paper-White": 333,
+      "Garbage Dataset PSU / Paper-Milk_Carton": 148,
+      "Garbage Dataset GD / cardboard": 1028,
+      "Garbage Dataset GD / glass": 1314,
+      "Garbage Dataset GD / metal": 751,
+      "Garbage Dataset GD / paper": 1128,
+      "Garbage Dataset GD / plastic": 1260,
+      "TrashIVL / glass": 1392,
+      "TrashIVL / metal": 980,
+      "TrashIVL / paper": 1051,
+      "TrashIVL / plastic": 1738,
+      "Garbage Dataset PSU expansión / cardboard": 58,
+      "Garbage Dataset PSU expansión / foam": 114,
+      "Garbage Dataset PSU expansión / glass": 83,
+      "Garbage Dataset PSU expansión / metal": 96,
+      "Garbage Dataset PSU expansión / paper-milk_carton": 8,
+      "Garbage Dataset PSU expansión / paper-other": 80,
+      "Garbage Dataset PSU expansión / paper-white": 40,
+      "Garbage Dataset PSU expansión / plastic": 2565
+    },
+    "val": {
+      "RealWaste / Food Organics": 48,
+      "RealWaste / Glass": 53,
+      "RealWaste / Metal": 95,
+      "RealWaste / Plastic": 112,
+      "RealWaste / Vegetation": 55,
+      "AlphaTrash / general": 73,
+      "AlphaTrash / metal": 34,
+      "AlphaTrash / organic": 52,
+      "AlphaTrash / paper": 48,
+      "AlphaTrash / plastic": 88
+    },
+    "cal": {
+      "RealWaste / Food Organics": 40,
+      "RealWaste / Glass": 40,
+      "RealWaste / Metal": 78,
+      "RealWaste / Plastic": 90,
+      "RealWaste / Vegetation": 40,
+      "AlphaTrash / general": 55,
+      "AlphaTrash / metal": 40,
+      "AlphaTrash / organic": 36,
+      "AlphaTrash / paper": 43,
+      "AlphaTrash / plastic": 75
+    },
+    "test": {
+      "RealWaste / Food Organics": 48,
+      "RealWaste / Glass": 48,
+      "RealWaste / Metal": 96,
+      "RealWaste / Plastic": 112,
+      "RealWaste / Vegetation": 53,
+      "AlphaTrash / general": 141,
+      "AlphaTrash / metal": 114,
+      "AlphaTrash / organic": 92,
+      "AlphaTrash / paper": 111,
+      "AlphaTrash / plastic": 197,
+      "Garbage Dataset PSU / restos revisados": 18,
+      "Garbage Dataset PSU / bandeja o mezcla revisada": 54,
+      "Garbage Dataset PSU / cáscara exploratoria": 11,
+      "Garbage Dataset PSU / Foam": 48,
+      "Garbage Dataset PSU / Plastic": 48,
+      "Garbage Dataset PSU / Glass": 48,
+      "Garbage Dataset PSU / Cardboard": 48,
+      "Garbage Dataset PSU / Metal": 48,
+      "Garbage Dataset PSU / Paper-Other": 48,
+      "Garbage Dataset PSU / Paper-White": 47,
+      "Garbage Dataset PSU / Paper-Milk_Carton": 48,
+      "Garbage Dataset GD / cardboard": 71,
+      "Garbage Dataset GD / glass": 58,
+      "Garbage Dataset GD / metal": 50,
+      "Garbage Dataset GD / paper": 66,
+      "Garbage Dataset GD / plastic": 72,
+      "TrashIVL / glass": 65,
+      "TrashIVL / metal": 66,
+      "TrashIVL / paper": 57,
+      "TrashIVL / plastic": 118
+    }
+  },
+  "policy": {
+    "temperature": 0.7128162384033203,
+    "normal_gate": [
+      0.87,
+      0.77
+    ],
+    "degraded_gate": [
+      0.94,
+      0.91
+    ]
+  },
+  "comparison": {
+    "normal": {
+      "R12": {
+        "RealWaste": {
+          "n": 357,
+          "correct": 328,
+          "errors": 3,
+          "held": 26,
+          "forced_correct": 344,
+          "matrix": [
+            [
+              91,
+              1,
+              9
+            ],
+            [
+              2,
+              237,
+              17
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "AlphaTrash": {
+          "n": 655,
+          "correct": 224,
+          "errors": 50,
+          "held": 381,
+          "forced_correct": 479,
+          "matrix": [
+            [
+              30,
+              3,
+              59
+            ],
+            [
+              2,
+              194,
+              226
+            ],
+            [
+              0,
+              45,
+              96
+            ]
+          ]
+        },
+        "Alpha restos": {
+          "n": 92,
+          "correct": 30,
+          "errors": 3,
+          "held": 59,
+          "forced_correct": 83,
+          "matrix": [
+            [
+              30,
+              3,
+              59
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Alpha plátano": {
+          "n": 13,
+          "correct": 2,
+          "errors": 0,
+          "held": 11,
+          "forced_correct": 13,
+          "matrix": [
+            [
+              2,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU inorgánicos": {
+          "n": 383,
+          "correct": 151,
+          "errors": 0,
+          "held": 232,
+          "forced_correct": 226,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              151,
+              232
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU sobras revisadas": {
+          "n": 18,
+          "correct": 6,
+          "errors": 3,
+          "held": 9,
+          "forced_correct": 11,
+          "matrix": [
+            [
+              6,
+              3,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU cáscaras exploratorias": {
+          "n": 11,
+          "correct": 0,
+          "errors": 2,
+          "held": 9,
+          "forced_correct": 6,
+          "matrix": [
+            [
+              0,
+              2,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU mezclas revisadas": {
+          "n": 54,
+          "correct": 0,
+          "errors": 5,
+          "held": 49,
+          "forced_correct": 36,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              49
+            ]
+          ]
+        },
+        "GD nuevos inorgánicos": {
+          "n": 317,
+          "correct": 133,
+          "errors": 1,
+          "held": 183,
+          "forced_correct": 211,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              133,
+              183
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "TrashIVL nuevos inorgánicos": {
+          "n": 306,
+          "correct": 70,
+          "errors": 0,
+          "held": 236,
+          "forced_correct": 158,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              70,
+              236
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "R13": {
+        "RealWaste": {
+          "n": 357,
+          "correct": 328,
+          "errors": 3,
+          "held": 26,
+          "forced_correct": 342,
+          "matrix": [
+            [
+              91,
+              1,
+              9
+            ],
+            [
+              2,
+              237,
+              17
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "AlphaTrash": {
+          "n": 655,
+          "correct": 275,
+          "errors": 66,
+          "held": 314,
+          "forced_correct": 495,
+          "matrix": [
+            [
+              39,
+              3,
+              50
+            ],
+            [
+              5,
+              236,
+              181
+            ],
+            [
+              1,
+              57,
+              83
+            ]
+          ]
+        },
+        "Alpha restos": {
+          "n": 92,
+          "correct": 39,
+          "errors": 3,
+          "held": 50,
+          "forced_correct": 81,
+          "matrix": [
+            [
+              39,
+              3,
+              50
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Alpha plátano": {
+          "n": 13,
+          "correct": 4,
+          "errors": 0,
+          "held": 9,
+          "forced_correct": 12,
+          "matrix": [
+            [
+              4,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU inorgánicos": {
+          "n": 383,
+          "correct": 184,
+          "errors": 0,
+          "held": 199,
+          "forced_correct": 331,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              184,
+              199
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU sobras revisadas": {
+          "n": 18,
+          "correct": 6,
+          "errors": 3,
+          "held": 9,
+          "forced_correct": 10,
+          "matrix": [
+            [
+              6,
+              3,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU cáscaras exploratorias": {
+          "n": 11,
+          "correct": 0,
+          "errors": 3,
+          "held": 8,
+          "forced_correct": 3,
+          "matrix": [
+            [
+              0,
+              3,
+              8
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU mezclas revisadas": {
+          "n": 54,
+          "correct": 0,
+          "errors": 7,
+          "held": 47,
+          "forced_correct": 26,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              47
+            ]
+          ]
+        },
+        "GD nuevos inorgánicos": {
+          "n": 317,
+          "correct": 171,
+          "errors": 1,
+          "held": 145,
+          "forced_correct": 280,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              171,
+              145
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "TrashIVL nuevos inorgánicos": {
+          "n": 306,
+          "correct": 119,
+          "errors": 0,
+          "held": 187,
+          "forced_correct": 251,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              119,
+              187
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "atenuada": {
+      "R12": {
+        "RealWaste": {
+          "n": 357,
+          "correct": 296,
+          "errors": 1,
+          "held": 60,
+          "forced_correct": 340,
+          "matrix": [
+            [
+              66,
+              1,
+              34
+            ],
+            [
+              0,
+              230,
+              26
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "AlphaTrash": {
+          "n": 655,
+          "correct": 84,
+          "errors": 7,
+          "held": 564,
+          "forced_correct": 500,
+          "matrix": [
+            [
+              12,
+              0,
+              80
+            ],
+            [
+              0,
+              72,
+              350
+            ],
+            [
+              0,
+              7,
+              134
+            ]
+          ]
+        },
+        "Alpha restos": {
+          "n": 92,
+          "correct": 12,
+          "errors": 0,
+          "held": 80,
+          "forced_correct": 78,
+          "matrix": [
+            [
+              12,
+              0,
+              80
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Alpha plátano": {
+          "n": 13,
+          "correct": 0,
+          "errors": 0,
+          "held": 13,
+          "forced_correct": 12,
+          "matrix": [
+            [
+              0,
+              0,
+              13
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU inorgánicos": {
+          "n": 383,
+          "correct": 83,
+          "errors": 0,
+          "held": 300,
+          "forced_correct": 224,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              83,
+              300
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU sobras revisadas": {
+          "n": 18,
+          "correct": 0,
+          "errors": 2,
+          "held": 16,
+          "forced_correct": 11,
+          "matrix": [
+            [
+              0,
+              2,
+              16
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU cáscaras exploratorias": {
+          "n": 11,
+          "correct": 0,
+          "errors": 1,
+          "held": 10,
+          "forced_correct": 6,
+          "matrix": [
+            [
+              0,
+              1,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU mezclas revisadas": {
+          "n": 54,
+          "correct": 0,
+          "errors": 1,
+          "held": 53,
+          "forced_correct": 32,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              53
+            ]
+          ]
+        },
+        "GD nuevos inorgánicos": {
+          "n": 317,
+          "correct": 49,
+          "errors": 0,
+          "held": 268,
+          "forced_correct": 209,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              49,
+              268
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "TrashIVL nuevos inorgánicos": {
+          "n": 306,
+          "correct": 23,
+          "errors": 0,
+          "held": 283,
+          "forced_correct": 153,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              23,
+              283
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "R13": {
+        "RealWaste": {
+          "n": 357,
+          "correct": 288,
+          "errors": 1,
+          "held": 68,
+          "forced_correct": 341,
+          "matrix": [
+            [
+              59,
+              1,
+              41
+            ],
+            [
+              0,
+              229,
+              27
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "AlphaTrash": {
+          "n": 655,
+          "correct": 106,
+          "errors": 10,
+          "held": 539,
+          "forced_correct": 490,
+          "matrix": [
+            [
+              12,
+              0,
+              80
+            ],
+            [
+              0,
+              94,
+              328
+            ],
+            [
+              1,
+              9,
+              131
+            ]
+          ]
+        },
+        "Alpha restos": {
+          "n": 92,
+          "correct": 12,
+          "errors": 0,
+          "held": 80,
+          "forced_correct": 68,
+          "matrix": [
+            [
+              12,
+              0,
+              80
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Alpha plátano": {
+          "n": 13,
+          "correct": 0,
+          "errors": 0,
+          "held": 13,
+          "forced_correct": 12,
+          "matrix": [
+            [
+              0,
+              0,
+              13
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU inorgánicos": {
+          "n": 383,
+          "correct": 97,
+          "errors": 0,
+          "held": 286,
+          "forced_correct": 284,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              97,
+              286
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU sobras revisadas": {
+          "n": 18,
+          "correct": 0,
+          "errors": 2,
+          "held": 16,
+          "forced_correct": 9,
+          "matrix": [
+            [
+              0,
+              2,
+              16
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU cáscaras exploratorias": {
+          "n": 11,
+          "correct": 0,
+          "errors": 1,
+          "held": 10,
+          "forced_correct": 5,
+          "matrix": [
+            [
+              0,
+              1,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU mezclas revisadas": {
+          "n": 54,
+          "correct": 0,
+          "errors": 1,
+          "held": 53,
+          "forced_correct": 26,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              53
+            ]
+          ]
+        },
+        "GD nuevos inorgánicos": {
+          "n": 317,
+          "correct": 69,
+          "errors": 0,
+          "held": 248,
+          "forced_correct": 268,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              69,
+              248
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "TrashIVL nuevos inorgánicos": {
+          "n": 306,
+          "correct": 35,
+          "errors": 0,
+          "held": 271,
+          "forced_correct": 226,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              35,
+              271
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "sin_luz_visible": {
+      "R12": {
+        "RealWaste": {
+          "n": 357,
+          "correct": 0,
+          "errors": 0,
+          "held": 357,
+          "forced_correct": 256,
+          "matrix": [
+            [
+              0,
+              0,
+              101
+            ],
+            [
+              0,
+              0,
+              256
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "AlphaTrash": {
+          "n": 655,
+          "correct": 0,
+          "errors": 0,
+          "held": 655,
+          "forced_correct": 422,
+          "matrix": [
+            [
+              0,
+              0,
+              92
+            ],
+            [
+              0,
+              0,
+              422
+            ],
+            [
+              0,
+              0,
+              141
+            ]
+          ]
+        },
+        "Alpha restos": {
+          "n": 92,
+          "correct": 0,
+          "errors": 0,
+          "held": 92,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              92
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Alpha plátano": {
+          "n": 13,
+          "correct": 0,
+          "errors": 0,
+          "held": 13,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              13
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU inorgánicos": {
+          "n": 383,
+          "correct": 0,
+          "errors": 0,
+          "held": 383,
+          "forced_correct": 383,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              383
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU sobras revisadas": {
+          "n": 18,
+          "correct": 0,
+          "errors": 0,
+          "held": 18,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              18
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU cáscaras exploratorias": {
+          "n": 11,
+          "correct": 0,
+          "errors": 0,
+          "held": 11,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU mezclas revisadas": {
+          "n": 54,
+          "correct": 0,
+          "errors": 0,
+          "held": 54,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              54
+            ]
+          ]
+        },
+        "GD nuevos inorgánicos": {
+          "n": 317,
+          "correct": 0,
+          "errors": 0,
+          "held": 317,
+          "forced_correct": 317,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              317
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "TrashIVL nuevos inorgánicos": {
+          "n": 306,
+          "correct": 0,
+          "errors": 0,
+          "held": 306,
+          "forced_correct": 306,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              306
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "R13": {
+        "RealWaste": {
+          "n": 357,
+          "correct": 0,
+          "errors": 0,
+          "held": 357,
+          "forced_correct": 256,
+          "matrix": [
+            [
+              0,
+              0,
+              101
+            ],
+            [
+              0,
+              0,
+              256
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "AlphaTrash": {
+          "n": 655,
+          "correct": 0,
+          "errors": 0,
+          "held": 655,
+          "forced_correct": 422,
+          "matrix": [
+            [
+              0,
+              0,
+              92
+            ],
+            [
+              0,
+              0,
+              422
+            ],
+            [
+              0,
+              0,
+              141
+            ]
+          ]
+        },
+        "Alpha restos": {
+          "n": 92,
+          "correct": 0,
+          "errors": 0,
+          "held": 92,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              92
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "Alpha plátano": {
+          "n": 13,
+          "correct": 0,
+          "errors": 0,
+          "held": 13,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              13
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU inorgánicos": {
+          "n": 383,
+          "correct": 0,
+          "errors": 0,
+          "held": 383,
+          "forced_correct": 383,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              383
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU sobras revisadas": {
+          "n": 18,
+          "correct": 0,
+          "errors": 0,
+          "held": 18,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              18
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU cáscaras exploratorias": {
+          "n": 11,
+          "correct": 0,
+          "errors": 0,
+          "held": 11,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "PSU mezclas revisadas": {
+          "n": 54,
+          "correct": 0,
+          "errors": 0,
+          "held": 54,
+          "forced_correct": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              54
+            ]
+          ]
+        },
+        "GD nuevos inorgánicos": {
+          "n": 317,
+          "correct": 0,
+          "errors": 0,
+          "held": 317,
+          "forced_correct": 317,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              317
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "TrashIVL nuevos inorgánicos": {
+          "n": 306,
+          "correct": 0,
+          "errors": 0,
+          "held": 306,
+          "forced_correct": 306,
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              306
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "calibration": {
+    "normal": [
+      {
+        "threshold": 0.87,
+        "precision": 0.9404761791229248,
+        "predicciones": 84,
+        "fotos_unicas": 84,
+        "acepta": true
+      },
+      {
+        "threshold": 0.77,
+        "precision": 0.9428571462631226,
+        "predicciones": 280,
+        "fotos_unicas": 280,
+        "acepta": true
+      }
+    ],
+    "degraded": [
+      {
+        "threshold": 0.94,
+        "precision": 0.9692307710647583,
+        "predicciones": 130,
+        "fotos_unicas": 65,
+        "acepta": true
+      },
+      {
+        "threshold": 0.91,
+        "precision": 0.980322003364563,
+        "predicciones": 559,
+        "fotos_unicas": 225,
+        "acepta": true
+      }
+    ]
+  },
+  "params": 37585
+}

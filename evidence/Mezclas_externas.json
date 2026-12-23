@@ -1,0 +1,33 @@
+{
+  "source": "UC Food Waste",
+  "results": {
+    "R12": {
+      "normal": {
+        "n": 9,
+        "held": 8,
+        "bad_organic": 0,
+        "bad_inorganic": 1
+      },
+      "atenuada": {
+        "n": 9,
+        "held": 9,
+        "bad_organic": 0,
+        "bad_inorganic": 0
+      }
+    },
+    "R13": {
+      "normal": {
+        "n": 9,
+        "held": 6,
+        "bad_organic": 0,
+        "bad_inorganic": 3
+      },
+      "atenuada": {
+        "n": 9,
+        "held": 9,
+        "bad_organic": 0,
+        "bad_inorganic": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si se usa este trabajo, cite la revisión y las fuentes originales de los datos."
+title: "IA clasificadora de residuos: diseño V4 y clasificador R13"
+type: software
+version: "R13-V4"
+authors:
+  - given-names: "Ángel Arnulfo"
+    family-names: "Zamora Adame"
+  - given-names: "Jesús Alexander"
+    family-names: "Aguilera Esparza"
+  - given-names: "Cristian"
+    family-names: "Ramírez"
+abstract: "Prototipo digital de separación de residuos y evidencia experimental de un clasificador de visión artificial."
+
+license: MIT

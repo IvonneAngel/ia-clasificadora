@@ -1,0 +1,12 @@
+{
+  "removed": {
+    "('gd', 'visually_close', 'old-train')": 388,
+    "('gd', 'visually_close', 'old-test')": 72,
+    "('gd', 'visually_close', 'new-test')": 246,
+    "('gd', 'visually_close', 'new-train')": 498,
+    "('gd', 'visually_close', 'old-val')": 4,
+    "('gd', 'visually_close', 'old-cal')": 4
+  },
+  "training_new": 5481,
+  "test_new": 317
+}

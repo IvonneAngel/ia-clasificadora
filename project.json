@@ -1,0 +1,72 @@
+{
+  "project": "IA clasificadora de residuos",
+  "revision": {
+    "design": "V4",
+    "model": "R13",
+    "weights_included": false,
+    "raw_images_included": false,
+    "hardware_validated": false
+  },
+  "model": {
+    "framework": "PyTorch",
+    "parameters": 37585,
+    "rgb_width": 96,
+    "rgb_height": 96,
+    "labels": [
+      "organico",
+      "inorganico",
+      "retener"
+    ],
+    "source": "evidence/Metricas_R13.json"
+  },
+  "data": {
+    "train": 23122,
+    "validation": 658,
+    "calibration": 537,
+    "test": 2101,
+    "source": "evidence/Metricas_R13.json"
+  },
+  "design": {
+    "width_mm": 644,
+    "depth_mm": 559.5,
+    "height_mm": 1063,
+    "physical_bins": 2,
+    "geometry": "design/geometria_v4.json",
+    "editable": "design/Clasificador_Compacto_V4.blend",
+    "drawings": "docs/Plano_arquitectonico_V4.pdf",
+    "sheets": 19,
+    "mesh_register": "design/registro_piezas_v4.csv",
+    "mesh_count": 164
+  },
+  "verification": {
+    "run": "python analysis/verificar_evidencia.py",
+    "scope": "consistency of archived metrics and geometry, not independent training replication",
+    "manifest_audit": "evidence/Auditoria_manifiestos_R13.json",
+    "reproduction_guide": "docs/REPRODUCIBILIDAD.md",
+    "model_test": "analysis/comprobar_modelo.py",
+    "model_test_executed_in_this_review": true,
+    "digital_report": "docs/VERIFICACION_DIGITAL.md",
+    "realwaste_replication": {
+      "count": 357,
+      "exact_match_all_three_conditions": true,
+      "record": "evidence/replica_RealWaste_R13.json"
+    },
+    "cpu_test": "evidence/pruebas_modelo_cpu_R13.json",
+    "geometry_audit": "evidence/auditoria_digital_V4.json",
+    "physical_tests_status": "pending"
+  },
+  "evidence_index": "docs/MAPEO_EVIDENCIA.md",
+  "roadmap": {
+    "status": "Avance significativo, investigación en curso dentro de los recursos del equipo estudiantil",
+    "next_steps": [
+      "Mejorar representatividad y balance de datos",
+      "Estudiar optimización de filtros convolucionales (kernels) y arquitectura",
+      "Reducir errores en cáscaras, mezclas y condiciones de iluminación difíciles",
+      "Medir inferencia e integración en hardware objetivo",
+      "Validar mecanismo físico con protocolo de pruebas"
+    ],
+    "r13_actual_change": "Adaptación de capas de salida; encoder congelado. Optimización de kernels pendiente."
+  },
+  "license": "MIT",
+  "third_party_licenses": "docs/FUENTES_Y_LICENCIAS.md"
+}

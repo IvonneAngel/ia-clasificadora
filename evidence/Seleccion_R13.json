@@ -1,0 +1,8 @@
+{
+  "criterio": "Solo validación; prueba no selecciona pesos",
+  "puntajes": {
+    "red completa": 0.6286000505710643,
+    "capas de salida": 0.6877600341041883
+  },
+  "seleccion": "capas de salida"
+}

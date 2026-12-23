@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "real": {
+      "rows": 2969,
+      "sha256_manifest": "4e6a6ddac34f2701024369e81cec59cdd50c5ea3237209a0bbf0e50792785618",
+      "unique_by_split_label": {
+        "train/0": 563,
+        "val/0": 103,
+        "cal/0": 80,
+        "test/0": 101,
+        "train/1": 1398,
+        "test/1": 256,
+        "val/1": 260,
+        "cal/1": 208
+      }
+    },
+    "alpha": {
+      "rows": 3188,
+      "sha256_manifest": "51b7a4d2f4bde4ad5af723f154405dd6d70138560042d3cb0e820b747f97a6ed",
+      "unique_by_split_label": {
+        "test/2": 141,
+        "test/1": 422,
+        "test/0": 92,
+        "train/2": 467,
+        "train/1": 1230,
+        "train/0": 292,
+        "cal/2": 55,
+        "val/2": 73,
+        "cal/1": 158,
+        "val/1": 170,
+        "cal/0": 36,
+        "val/0": 52
+      }
+    },
+    "thai": {
+      "rows": 5952,
+      "sha256_manifest": "f97f44e8b5287abd8fc71037febb144afb2ecfdf3b9fa52ecad9da3888b4a65b",
+      "unique_by_split_label": {
+        "test/0": 29,
+        "test/2": 54,
+        "test/1": 383,
+        "train/2": 330,
+        "train/0": 70,
+        "train/1": 5086
+      }
+    },
+    "gd_clean": {
+      "rows": 5798,
+      "sha256_manifest": "b0741c62783871442534530db62c6a2b145838f0b1e29d81f732ed2ebb253444",
+      "unique_by_split_label": {
+        "test/1": 317,
+        "train/1": 5481
+      }
+    },
+    "ivl_clean": {
+      "rows": 5467,
+      "sha256_manifest": "5f76d468a7fc7ac477a02aa1a4fdbc41df3d147422f4aec598917fc3f40f71bc",
+      "unique_by_split_label": {
+        "test/1": 306,
+        "train/1": 5161
+      }
+    },
+    "psu_clean": {
+      "rows": 3044,
+      "sha256_manifest": "24fe80e62691365d1ac694d8bda8ce1f6e090860f303ee1a9c8e919899f714e6",
+      "unique_by_split_label": {
+        "train/1": 3044
+      }
+    }
+  },
+  "unique_counts": {
+    "train": 23122,
+    "val": 658,
+    "cal": 537,
+    "test": 2101
+  },
+  "labels": {
+    "train": {
+      "0": 925,
+      "1": 21400,
+      "2": 797
+    },
+    "val": {
+      "0": 155,
+      "1": 430,
+      "2": 73
+    },
+    "cal": {
+      "0": 116,
+      "1": 366,
+      "2": 55
+    },
+    "test": {
+      "0": 222,
+      "1": 1684,
+      "2": 195
+    }
+  },
+  "duplicate_exact_sha256": {},
+  "checkpoint_sha256": "ca01ca5b65e387638b74a0a20fab4db5cd3e96205f5244124bcff1de366c1516",
+  "scope": "Metadatos archivados; no prueba igualdad de contenido de fotos ni independencia de escenas."
+}

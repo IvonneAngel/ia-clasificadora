@@ -1,0 +1,12 @@
+{
+  "removed": {
+    "('ivl', 'visually_close', 'old-train')": 747,
+    "('ivl', 'exact')": 130,
+    "('ivl', 'visually_close', 'old-test')": 66,
+    "('ivl', 'visually_close', 'new-train')": 206,
+    "('ivl', 'visually_close', 'new-test')": 29,
+    "('ivl', 'visually_close', 'old-cal')": 1
+  },
+  "training_new": 5161,
+  "test_new": 306
+}

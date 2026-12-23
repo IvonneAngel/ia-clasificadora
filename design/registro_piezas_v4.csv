@@ -1,0 +1,165 @@
+id,grupo,objeto_blender,xmin_mm,xmax_mm,ymin_mm,ymax_mm,zmin_mm,zmax_mm,ancho_mm,fondo_mm,alto_mm,alcance
+01.01,01 | Chasis y carcasa,Pata de neopreno · apoyo independiente,-270.0,-208.0,-219.0,-157.0,5.0,26.0,62.0,62.0,21.0,Envolvente global F1; no cota de corte ni tolerancia
+01.02,01 | Chasis y carcasa,Pata de neopreno · apoyo independiente.001,-270.0,-208.0,157.0,219.0,5.0,26.0,62.0,62.0,21.0,Envolvente global F1; no cota de corte ni tolerancia
+01.03,01 | Chasis y carcasa,Pata de neopreno · apoyo independiente.002,208.0,270.0,-219.0,-157.0,5.0,26.0,62.0,62.0,21.0,Envolvente global F1; no cota de corte ni tolerancia
+01.04,01 | Chasis y carcasa,Pata de neopreno · apoyo independiente.003,208.0,270.0,157.0,219.0,5.0,26.0,62.0,62.0,21.0,Envolvente global F1; no cota de corte ni tolerancia
+01.05,01 | Chasis y carcasa,Bastidor en retranqueo · pedestal inferior,-297.5,297.5,-238.5,238.5,20.0,74.0,595.0,477.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+01.06,01 | Chasis y carcasa,Zócalo de choque extraíble,-321.0,321.0,-267.5,267.5,58.0,100.0,642.0,535.0,42.0,Envolvente global F1; no cota de corte ni tolerancia
+01.07,01 | Chasis y carcasa,Unión continua | casco izquierdo y derecho,-322.0,322.0,-271.0,271.0,91.0,811.0,644.0,542.0,720.0,Envolvente global F1; no cota de corte ni tolerancia
+01.08,01 | Chasis y carcasa,Larguero plegado,-291.0,-275.0,-210.5,244.5,101.5,758.5,16.0,455.0,657.0,Envolvente global F1; no cota de corte ni tolerancia
+01.09,01 | Chasis y carcasa,Jamba vertical compartimento,-303.5,-262.5,-249.5,-214.5,105.5,738.5,41.0,35.0,633.0,Envolvente global F1; no cota de corte ni tolerancia
+01.10,01 | Chasis y carcasa,Larguero plegado.001,275.0,291.0,-210.5,244.5,101.5,758.5,16.0,455.0,657.0,Envolvente global F1; no cota de corte ni tolerancia
+01.11,01 | Chasis y carcasa,Jamba vertical compartimento.001,262.5,303.5,-249.5,-214.5,105.5,738.5,41.0,35.0,633.0,Envolvente global F1; no cota de corte ni tolerancia
+01.12,01 | Chasis y carcasa,Punto de anclaje interior,-292.0,-282.0,-208.0,-206.2,215.0,225.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+01.13,01 | Chasis y carcasa,Punto de anclaje interior | ranura,-289.11,-284.89,-206.29,-205.69,217.89,222.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.14,01 | Chasis y carcasa,Punto de anclaje interior | ranura.001,-289.11,-284.89,-206.29,-205.69,217.89,222.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.15,01 | Chasis y carcasa,Punto de anclaje interior.001,-292.0,-282.0,-208.0,-206.2,655.0,665.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+01.16,01 | Chasis y carcasa,Punto de anclaje interior | ranura.002,-289.11,-284.89,-206.29,-205.69,657.89,662.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.17,01 | Chasis y carcasa,Punto de anclaje interior | ranura.003,-289.11,-284.89,-206.29,-205.69,657.89,662.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.18,01 | Chasis y carcasa,Punto de anclaje interior.002,282.0,292.0,-208.0,-206.2,215.0,225.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+01.19,01 | Chasis y carcasa,Punto de anclaje interior | ranura.004,284.89,289.11,-206.29,-205.69,217.89,222.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.20,01 | Chasis y carcasa,Punto de anclaje interior | ranura.005,284.89,289.11,-206.29,-205.69,217.89,222.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.21,01 | Chasis y carcasa,Punto de anclaje interior.003,282.0,292.0,-208.0,-206.2,655.0,665.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+01.22,01 | Chasis y carcasa,Punto de anclaje interior | ranura.006,284.89,289.11,-206.29,-205.69,657.89,662.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.23,01 | Chasis y carcasa,Punto de anclaje interior | ranura.007,284.89,289.11,-206.29,-205.69,657.89,662.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+01.24,01 | Chasis y carcasa,Piso estanco | cassette de cubetas,-274.0,274.0,-225.5,237.5,94.0,110.0,548.0,463.0,16.0,Envolvente global F1; no cota de corte ni tolerancia
+01.25,01 | Chasis y carcasa,Umbral enrasado,-261.0,261.0,-262.5,-235.5,100.5,121.5,522.0,27.0,21.0,Envolvente global F1; no cota de corte ni tolerancia
+01.26,01 | Chasis y carcasa,Hueco de zócalo para puntera,-170.5,170.5,-259.0,-219.0,42.0,64.0,341.0,40.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
+01.27,01 | Chasis y carcasa,Apoyo fijo de bisagra,-301.0,-265.0,-251.5,-226.5,210.5,241.5,36.0,25.0,31.0,Envolvente global F1; no cota de corte ni tolerancia
+01.28,01 | Chasis y carcasa,Apoyo fijo de bisagra.001,-301.0,-265.0,-251.5,-226.5,645.5,676.5,36.0,25.0,31.0,Envolvente global F1; no cota de corte ni tolerancia
+01.29,01 | Chasis y carcasa,Placa técnica posterior,78.0,232.0,271.0,277.0,134.5,181.5,154.0,6.0,47.0,Envolvente global F1; no cota de corte ni tolerancia
+02.01,02 | Puerta de servicio,Puerta principal | chapa de una pieza,-254.0,254.0,-273.0,-250.0,119.5,784.5,508.0,23.0,665.0,Envolvente global F1; no cota de corte ni tolerancia
+02.02,02 | Puerta de servicio,Contraplaca de empuñadura embutida,75.0,211.0,-251.5,-240.5,695.0,737.0,136.0,11.0,42.0,Envolvente global F1; no cota de corte ni tolerancia
+02.03,02 | Puerta de servicio,Uña interna de tracción,92.0,194.0,-263.0,-255.0,718.0,726.0,102.0,8.0,8.0,Envolvente global F1; no cota de corte ni tolerancia
+02.04,02 | Puerta de servicio,Burlete perimetral posterior,-240.5,240.5,-248.0,-237.0,132.5,759.5,481.0,11.0,627.0,Envolvente global F1; no cota de corte ni tolerancia
+02.05,02 | Puerta de servicio,Nervadura de servicio posterior,-189.5,-176.5,-244.5,-221.5,207.5,692.5,13.0,23.0,485.0,Envolvente global F1; no cota de corte ni tolerancia
+02.06,02 | Puerta de servicio,Nervadura de servicio posterior.001,176.5,189.5,-244.5,-221.5,207.5,692.5,13.0,23.0,485.0,Envolvente global F1; no cota de corte ni tolerancia
+02.07,02 | Puerta de servicio,Pasador de bisagra de servicio,-279.0,-265.0,-253.0,-239.0,198.0,252.0,14.0,14.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+02.08,02 | Puerta de servicio,Apoyo de bisagra en puerta,-275.0,-203.0,-252.0,-228.0,211.5,240.5,72.0,24.0,29.0,Envolvente global F1; no cota de corte ni tolerancia
+02.09,02 | Puerta de servicio,Pasador de bisagra de servicio.001,-279.0,-265.0,-253.0,-239.0,633.0,687.0,14.0,14.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+02.10,02 | Puerta de servicio,Apoyo de bisagra en puerta.001,-275.0,-203.0,-252.0,-228.0,646.5,675.5,72.0,24.0,29.0,Envolvente global F1; no cota de corte ni tolerancia
+02.11,02 | Puerta de servicio,Tornillo negro cautivo del respaldo,-223.0,-213.0,-236.0,-234.2,167.0,177.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+02.12,02 | Puerta de servicio,Tornillo negro cautivo del respaldo | ranura,-220.11,-215.89,-234.29,-233.69,169.89,174.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+02.13,02 | Puerta de servicio,Tornillo negro cautivo del respaldo | ranura.001,-220.11,-215.89,-234.29,-233.69,169.89,174.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+02.14,02 | Puerta de servicio,Tornillo negro cautivo del respaldo.001,210.0,220.0,-236.0,-234.2,170.0,180.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+02.15,02 | Puerta de servicio,Tornillo negro cautivo del respaldo | ranura.002,212.89,217.11,-234.29,-233.69,172.89,177.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+02.16,02 | Puerta de servicio,Tornillo negro cautivo del respaldo | ranura.003,212.89,217.11,-234.29,-233.69,172.89,177.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+02.17,02 | Puerta de servicio,Tornillo negro cautivo del respaldo.002,212.0,222.0,-236.0,-234.2,687.0,697.0,10.0,1.8,10.0,Envolvente global F1; no cota de corte ni tolerancia
+02.18,02 | Puerta de servicio,Tornillo negro cautivo del respaldo | ranura.004,214.89,219.11,-234.29,-233.69,689.89,694.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+02.19,02 | Puerta de servicio,Tornillo negro cautivo del respaldo | ranura.005,214.89,219.11,-234.29,-233.69,689.89,694.11,4.22,0.6,4.22,Envolvente global F1; no cota de corte ni tolerancia
+03.01,03 | Entrada de una pieza,Cuerpo superior de una pieza · costados y espalda,-321.0,321.0,-271.0,271.0,782.0,1037.0,642.0,542.0,255.0,Envolvente global F1; no cota de corte ni tolerancia
+03.02,03 | Entrada de una pieza,Frente integrado · entrada y faldón contiguos,-262.5,262.5,-275.0,-247.0,785.5,1030.0,525.0,28.0,244.5,Envolvente global F1; no cota de corte ni tolerancia
+03.03,03 | Entrada de una pieza,Marco pasante · perfil continuo por dentro y fuera,-190.5,190.5,-281.0,-248.0,845.0,974.5,381.0,33.0,129.5,Envolvente global F1; no cota de corte ni tolerancia
+03.04,03 | Entrada de una pieza,Borde interior corto de la boca existente,-180.5,180.5,-252.0,-208.0,851.0,955.0,361.0,44.0,104.0,Envolvente global F1; no cota de corte ni tolerancia
+03.05,03 | Entrada de una pieza,Capota negra | placa curvada con retorno,-318.5,318.5,-267.5,267.5,1028.0,1068.0,637.0,535.0,40.0,Envolvente global F1; no cota de corte ni tolerancia
+03.06,03 | Entrada de una pieza,Cubrejunta posterior de carcasa,-117.5,117.5,237.0,263.0,1038.0,1054.0,235.0,26.0,16.0,Envolvente global F1; no cota de corte ni tolerancia
+03.07,03 | Entrada de una pieza,Retención posterior de capota,-92.5,-83.5,268.0,269.8,1040.5,1049.5,9.0,1.8,9.0,Envolvente global F1; no cota de corte ni tolerancia
+03.08,03 | Entrada de una pieza,Retención posterior de capota | ranura,-89.9,-86.1,269.71,270.31,1043.1,1046.9,3.8,0.6,3.8,Envolvente global F1; no cota de corte ni tolerancia
+03.09,03 | Entrada de una pieza,Retención posterior de capota | ranura.001,-89.9,-86.1,269.71,270.31,1043.1,1046.9,3.8,0.6,3.8,Envolvente global F1; no cota de corte ni tolerancia
+03.10,03 | Entrada de una pieza,Retención posterior de capota.001,83.5,92.5,268.0,269.8,1040.5,1049.5,9.0,1.8,9.0,Envolvente global F1; no cota de corte ni tolerancia
+03.11,03 | Entrada de una pieza,Retención posterior de capota | ranura.002,86.1,89.9,269.71,270.31,1043.1,1046.9,3.8,0.6,3.8,Envolvente global F1; no cota de corte ni tolerancia
+03.12,03 | Entrada de una pieza,Retención posterior de capota | ranura.003,86.1,89.9,269.71,270.31,1043.1,1046.9,3.8,0.6,3.8,Envolvente global F1; no cota de corte ni tolerancia
+03.13,03 | Entrada de una pieza,Travesaño oculto detrás de junta superior,-255.0,255.0,-253.0,-235.0,1015.0,1039.0,510.0,18.0,24.0,Envolvente global F1; no cota de corte ni tolerancia
+03.14,03 | Entrada de una pieza,Visor monocromo integrado,-72.5,72.5,-277.5,-270.5,988.0,1016.0,145.0,7.0,28.0,Envolvente global F1; no cota de corte ni tolerancia
+03.15,03 | Entrada de una pieza,Indicador tenue de espera,-57.0,-45.0,-280.0,-278.0,1000.1,1003.9,12.0,2.0,3.8,Envolvente global F1; no cota de corte ni tolerancia
+03.16,03 | Entrada de una pieza,Lectura local de ingreso,-221.0,-207.0,-277.5,-274.5,912.5,919.5,14.0,3.0,7.0,Envolvente global F1; no cota de corte ni tolerancia
+03.17,03 | Entrada de una pieza,Lectura local de ingreso.001,207.0,221.0,-277.5,-274.5,912.5,919.5,14.0,3.0,7.0,Envolvente global F1; no cota de corte ni tolerancia
+03.18,03 | Entrada de una pieza,Alojamiento placa electrónica posterior,-139.5,139.5,259.0,274.0,848.0,1000.0,279.0,15.0,152.0,Envolvente global F1; no cota de corte ni tolerancia
+03.19,03 | Entrada de una pieza,Fondo sombreado de rejilla posterior,-119.0,119.0,269.5,278.5,865.5,982.5,238.0,9.0,117.0,Envolvente global F1; no cota de corte ni tolerancia
+03.20,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos",-100.5,100.5,195.83,203.09,906.67,913.02,201.0,7.26,6.35,Envolvente global F1; no cota de corte ni tolerancia
+03.21,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos.001",-100.5,100.5,194.92,202.17,917.13,923.48,201.0,7.25,6.35,Envolvente global F1; no cota de corte ni tolerancia
+03.22,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos.002",-100.5,100.5,194.0,201.26,927.59,933.94,201.0,7.26,6.35,Envolvente global F1; no cota de corte ni tolerancia
+03.23,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos.003",-100.5,100.5,193.09,200.34,938.05,944.4,201.0,7.25,6.35,Envolvente global F1; no cota de corte ni tolerancia
+03.24,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos.004",-100.5,100.5,192.17,199.43,948.51,954.86,201.0,7.26,6.35,Envolvente global F1; no cota de corte ni tolerancia
+03.25,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos.005",-100.5,100.5,191.26,198.51,958.97,965.32,201.0,7.25,6.35,Envolvente global F1; no cota de corte ni tolerancia
+03.26,03 | Entrada de una pieza,"Lama negra · electrónica, no residuos.006",-100.5,100.5,190.34,197.6,969.44,975.78,201.0,7.26,6.34,Envolvente global F1; no cota de corte ni tolerancia
+03.27,03 | Entrada de una pieza,Tornillo de servicio electrónico,-131.25,-124.75,276.0,277.8,863.75,870.25,6.5,1.8,6.5,Envolvente global F1; no cota de corte ni tolerancia
+03.28,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura,-129.35,-126.65,277.71,278.31,865.65,868.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.29,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.001,-129.35,-126.65,277.71,278.31,865.65,868.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.30,03 | Entrada de una pieza,Tornillo de servicio electrónico.001,-131.25,-124.75,276.0,277.8,977.75,984.25,6.5,1.8,6.5,Envolvente global F1; no cota de corte ni tolerancia
+03.31,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.002,-129.35,-126.65,277.71,278.31,979.65,982.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.32,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.003,-129.35,-126.65,277.71,278.31,979.65,982.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.33,03 | Entrada de una pieza,Tornillo de servicio electrónico.002,124.75,131.25,276.0,277.8,863.75,870.25,6.5,1.8,6.5,Envolvente global F1; no cota de corte ni tolerancia
+03.34,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.004,126.65,129.35,277.71,278.31,865.65,868.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.35,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.005,126.65,129.35,277.71,278.31,865.65,868.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.36,03 | Entrada de una pieza,Tornillo de servicio electrónico.003,124.75,131.25,276.0,277.8,977.75,984.25,6.5,1.8,6.5,Envolvente global F1; no cota de corte ni tolerancia
+03.37,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.006,126.65,129.35,277.71,278.31,979.65,982.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+03.38,03 | Entrada de una pieza,Tornillo de servicio electrónico | ranura.007,126.65,129.35,277.71,278.31,979.65,982.35,2.7,0.6,2.7,Envolvente global F1; no cota de corte ni tolerancia
+04.01,"04 | Cámara, bandeja y retención",Protector físico de acceso · superficie continua,-152.0,152.0,-191.0,-69.0,969.5,980.5,304.0,122.0,11.0,Envolvente global F1; no cota de corte ni tolerancia
+04.02,"04 | Cámara, bandeja y retención",Retorno lateral del protector,-153.0,-139.0,-187.5,-74.5,964.0,986.0,14.0,113.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
+04.03,"04 | Cámara, bandeja y retención",Retorno lateral del protector.001,139.0,153.0,-187.5,-74.5,964.0,986.0,14.0,113.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
+04.04,"04 | Cámara, bandeja y retención",Eje superior cautivo del protector,-183.0,183.0,-199.0,-181.0,966.0,984.0,366.0,18.0,18.0,Envolvente global F1; no cota de corte ni tolerancia
+04.05,"04 | Cámara, bandeja y retención",Buje lateral del protector,-186.0,-164.0,-204.0,-176.0,962.0,990.0,22.0,28.0,28.0,Envolvente global F1; no cota de corte ni tolerancia
+04.06,"04 | Cámara, bandeja y retención",Buje lateral del protector.001,164.0,186.0,-204.0,-176.0,962.0,990.0,22.0,28.0,28.0,Envolvente global F1; no cota de corte ni tolerancia
+04.07,"04 | Cámara, bandeja y retención",Bandeja compacta basculante | base solidaria,-150.5,150.5,-194.0,-24.0,839.5,852.5,301.0,170.0,13.0,Envolvente global F1; no cota de corte ni tolerancia
+04.08,"04 | Cámara, bandeja y retención",Pestaña de 6 mm de la bandeja,-147.0,-137.0,-187.5,-28.5,851.0,861.0,10.0,159.0,10.0,Envolvente global F1; no cota de corte ni tolerancia
+04.09,"04 | Cámara, bandeja y retención",Pestaña de 6 mm de la bandeja.001,137.0,147.0,-187.5,-28.5,851.0,861.0,10.0,159.0,10.0,Envolvente global F1; no cota de corte ni tolerancia
+04.10,"04 | Cámara, bandeja y retención",Nervadura inferior de bandeja,-131.0,131.0,-119.5,-90.5,829.0,841.0,262.0,29.0,12.0,Envolvente global F1; no cota de corte ni tolerancia
+04.11,"04 | Cámara, bandeja y retención",Eje de salida de bandeja,-168.0,168.0,-32.0,-16.0,838.0,854.0,336.0,16.0,16.0,Envolvente global F1; no cota de corte ni tolerancia
+04.12,"04 | Cámara, bandeja y retención",Apoyo fijo de piso de inspección,-172.5,-153.5,-218.5,-5.5,789.5,840.5,19.0,213.0,51.0,Envolvente global F1; no cota de corte ni tolerancia
+04.13,"04 | Cámara, bandeja y retención",Pared fija de inspección,-171.5,-154.5,-219.0,-9.0,839.0,969.0,17.0,210.0,130.0,Envolvente global F1; no cota de corte ni tolerancia
+04.14,"04 | Cámara, bandeja y retención",Tornillo negro de servicio interior,-167.8,-158.2,-176.8,-167.2,971.0,976.0,9.6,9.6,5.0,Envolvente global F1; no cota de corte ni tolerancia
+04.15,"04 | Cámara, bandeja y retención",Tornillo negro de servicio interior.001,-167.8,-158.2,-43.8,-34.2,971.0,976.0,9.6,9.6,5.0,Envolvente global F1; no cota de corte ni tolerancia
+04.16,"04 | Cámara, bandeja y retención",Apoyo fijo de piso de inspección.001,153.5,172.5,-218.5,-5.5,789.5,840.5,19.0,213.0,51.0,Envolvente global F1; no cota de corte ni tolerancia
+04.17,"04 | Cámara, bandeja y retención",Pared fija de inspección.001,154.5,171.5,-219.0,-9.0,839.0,969.0,17.0,210.0,130.0,Envolvente global F1; no cota de corte ni tolerancia
+04.18,"04 | Cámara, bandeja y retención",Tornillo negro de servicio interior.002,158.2,167.8,-176.8,-167.2,971.0,976.0,9.6,9.6,5.0,Envolvente global F1; no cota de corte ni tolerancia
+04.19,"04 | Cámara, bandeja y retención",Tornillo negro de servicio interior.003,158.2,167.8,-43.8,-34.2,971.0,976.0,9.6,9.6,5.0,Envolvente global F1; no cota de corte ni tolerancia
+04.20,"04 | Cámara, bandeja y retención",Testero fijo de la cámara de inspección,-169.5,169.5,-15.5,-2.5,840.5,965.5,339.0,13.0,125.0,Envolvente global F1; no cota de corte ni tolerancia
+04.21,"04 | Cámara, bandeja y retención","Labio fijo de retorno, enrasado con bandeja",-159.0,159.0,-255.0,-197.0,837.0,851.0,318.0,58.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+04.22,"04 | Cámara, bandeja y retención",Conjunto fijo de bloqueo de bandeja,167.5,206.5,-54.5,-15.5,823.5,864.5,39.0,39.0,41.0,Envolvente global F1; no cota de corte ni tolerancia
+04.23,"04 | Cámara, bandeja y retención",Leva de cierre retenida por el eje,178.0,202.0,-34.0,-14.0,837.0,857.0,24.0,20.0,20.0,Envolvente global F1; no cota de corte ni tolerancia
+04.24,"04 | Cámara, bandeja y retención",Pasador conceptual de bloqueo de boca,161.0,192.0,-199.8,-184.2,904.2,919.8,31.0,15.6,15.6,Envolvente global F1; no cota de corte ni tolerancia
+04.25,"04 | Cámara, bandeja y retención",Presencia · pareja emisor y receptor,-184.5,-169.5,-254.0,-216.0,906.0,932.0,15.0,38.0,26.0,Envolvente global F1; no cota de corte ni tolerancia
+04.26,"04 | Cámara, bandeja y retención",Ventana de presencia protegida,-177.0,-166.38,-244.0,-230.0,913.0,927.0,10.62,14.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+04.27,"04 | Cámara, bandeja y retención",Presencia · pareja emisor y receptor.001,169.5,184.5,-254.0,-216.0,906.0,932.0,15.0,38.0,26.0,Envolvente global F1; no cota de corte ni tolerancia
+04.28,"04 | Cámara, bandeja y retención",Ventana de presencia protegida.001,166.38,177.0,-244.0,-230.0,913.0,927.0,10.62,14.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+04.29,"04 | Cámara, bandeja y retención",Travesaño sencillo de óptica,-175.0,175.0,-119.5,-72.5,1017.0,1033.0,350.0,47.0,16.0,Envolvente global F1; no cota de corte ni tolerancia
+04.30,"04 | Cámara, bandeja y retención",Cámara de inspección cenital,-28.0,28.0,-124.0,-68.0,1004.0,1031.0,56.0,56.0,27.0,Envolvente global F1; no cota de corte ni tolerancia
+04.31,"04 | Cámara, bandeja y retención",Lente negra orientada a la bandeja,-13.9,13.9,-110.0,-82.0,1000.0,1007.0,27.8,28.0,7.0,Envolvente global F1; no cota de corte ni tolerancia
+04.32,"04 | Cámara, bandeja y retención",Iluminación pareja del bolsillo,-145.0,-129.0,-177.0,-57.0,994.0,1008.0,16.0,120.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+04.33,"04 | Cámara, bandeja y retención",Difusor tenue interior,-142.5,-131.5,-173.0,-61.0,991.5,994.5,11.0,112.0,3.0,Envolvente global F1; no cota de corte ni tolerancia
+04.34,"04 | Cámara, bandeja y retención",Iluminación pareja del bolsillo.001,129.0,145.0,-177.0,-57.0,994.0,1008.0,16.0,120.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+04.35,"04 | Cámara, bandeja y retención",Difusor tenue interior.001,131.5,142.5,-173.0,-61.0,991.5,994.5,11.0,112.0,3.0,Envolvente global F1; no cota de corte ni tolerancia
+04.36,"04 | Cámara, bandeja y retención",Guía de caída compacta · lateral fijo,-179.0,-161.0,-193.0,-5.0,730.0,810.0,18.0,188.0,80.0,Envolvente global F1; no cota de corte ni tolerancia
+04.37,"04 | Cámara, bandeja y retención",Guía de caída compacta · lateral fijo.001,161.0,179.0,-193.0,-5.0,730.0,810.0,18.0,188.0,80.0,Envolvente global F1; no cota de corte ni tolerancia
+04.38,"04 | Cámara, bandeja y retención",Faldón fijo frontal sobre el desviador,-172.0,172.0,-234.0,-214.0,722.0,810.0,344.0,20.0,88.0,Envolvente global F1; no cota de corte ni tolerancia
+05.01,05 | Distribuidor A/B,Conductor descendente -1,-243.15,-174.85,-178.5,118.5,508.46,681.54,68.3,297.0,173.08,Envolvente global F1; no cota de corte ni tolerancia
+05.02,05 | Distribuidor A/B,Conductor descendente 1,174.85,243.15,-178.5,118.5,508.46,681.54,68.3,297.0,173.08,Envolvente global F1; no cota de corte ni tolerancia
+05.03,05 | Distribuidor A/B,Pantalla posterior de separación de flujo,-228.5,228.5,126.0,140.0,509.0,699.0,457.0,14.0,190.0,Envolvente global F1; no cota de corte ni tolerancia
+05.04,05 | Distribuidor A/B,Placa basculante intercambiable,-166.0,166.0,-168.5,92.5,583.0,595.0,332.0,261.0,12.0,Envolvente global F1; no cota de corte ni tolerancia
+05.05,05 | Distribuidor A/B,Labio frontal de descarga,-159.0,159.0,-152.5,-141.5,591.5,604.5,318.0,11.0,13.0,Envolvente global F1; no cota de corte ni tolerancia
+05.06,05 | Distribuidor A/B,Labio posterior de descarga,-159.0,159.0,64.5,75.5,591.5,604.5,318.0,11.0,13.0,Envolvente global F1; no cota de corte ni tolerancia
+05.07,05 | Distribuidor A/B,Eje en bujes cerrados,-9.0,9.0,-173.0,129.0,580.0,598.0,18.0,302.0,18.0,Envolvente global F1; no cota de corte ni tolerancia
+05.08,05 | Distribuidor A/B,Reductor de desvío detrás de la cámara de caída,-29.5,29.5,140.0,170.0,562.5,615.5,59.0,30.0,53.0,Envolvente global F1; no cota de corte ni tolerancia
+06.01,06 | Cubetas extraíbles,Cubeta A · ORGÁNICO | polipropileno moldeado,-246.0,-10.0,-189.0,209.0,125.0,478.0,236.0,398.0,353.0,Envolvente global F1; no cota de corte ni tolerancia
+06.02,06 | Cubetas extraíbles,Pestaña de carga A,-248.0,-8.0,-190.5,210.5,460.0,477.0,240.0,401.0,17.0,Envolvente global F1; no cota de corte ni tolerancia
+06.03,06 | Cubetas extraíbles,Copa de extracción encastrada A,-201.0,-55.0,-192.0,-175.0,358.5,403.5,146.0,17.0,45.0,Envolvente global F1; no cota de corte ni tolerancia
+06.04,06 | Cubetas extraíbles,Fondo oscuro de asa A,-190.0,-66.0,-176.5,-171.5,365.0,397.0,124.0,5.0,32.0,Envolvente global F1; no cota de corte ni tolerancia
+06.05,06 | Cubetas extraíbles,Nervio antideformación A,-165.0,-157.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.06,06 | Cubetas extraíbles,Nervio antideformación A.001,-99.0,-91.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.07,06 | Cubetas extraíbles,Nervio antideformación A.002,-179.0,-171.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.08,06 | Cubetas extraíbles,Nervio antideformación A.003,-85.0,-77.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.09,06 | Cubetas extraíbles,Nervio antideformación A.004,-193.0,-185.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.10,06 | Cubetas extraíbles,Nervio antideformación A.005,-71.0,-63.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.11,06 | Cubetas extraíbles,Nervio antideformación A.006,-207.0,-199.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.12,06 | Cubetas extraíbles,Nervio antideformación A.007,-57.0,-49.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.13,06 | Cubetas extraíbles,Riel de rodadura A,-220.0,-202.0,-199.5,223.5,109.0,123.0,18.0,423.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+06.14,06 | Cubetas extraíbles,Retén trasero A,-220.5,-201.5,190.5,205.5,131.0,153.0,19.0,15.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
+06.15,06 | Cubetas extraíbles,Riel de rodadura A.001,-54.0,-36.0,-199.5,223.5,109.0,123.0,18.0,423.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+06.16,06 | Cubetas extraíbles,Retén trasero A.001,-54.5,-35.5,190.5,205.5,131.0,153.0,19.0,15.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
+06.17,06 | Cubetas extraíbles,Cubeta B · INORGÁNICO | polipropileno moldeado,10.0,246.0,-189.0,209.0,125.0,478.0,236.0,398.0,353.0,Envolvente global F1; no cota de corte ni tolerancia
+06.18,06 | Cubetas extraíbles,Pestaña de carga B,8.0,248.0,-190.5,210.5,460.0,477.0,240.0,401.0,17.0,Envolvente global F1; no cota de corte ni tolerancia
+06.19,06 | Cubetas extraíbles,Copa de extracción encastrada B,55.0,201.0,-192.0,-175.0,358.5,403.5,146.0,17.0,45.0,Envolvente global F1; no cota de corte ni tolerancia
+06.20,06 | Cubetas extraíbles,Fondo oscuro de asa B,66.0,190.0,-176.5,-171.5,365.0,397.0,124.0,5.0,32.0,Envolvente global F1; no cota de corte ni tolerancia
+06.21,06 | Cubetas extraíbles,Nervio antideformación B,91.0,99.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.22,06 | Cubetas extraíbles,Nervio antideformación B.001,157.0,165.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.23,06 | Cubetas extraíbles,Nervio antideformación B.002,77.0,85.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.24,06 | Cubetas extraíbles,Nervio antideformación B.003,171.0,179.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.25,06 | Cubetas extraíbles,Nervio antideformación B.004,63.0,71.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.26,06 | Cubetas extraíbles,Nervio antideformación B.005,185.0,193.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.27,06 | Cubetas extraíbles,Nervio antideformación B.006,49.0,57.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.28,06 | Cubetas extraíbles,Nervio antideformación B.007,199.0,207.0,-177.0,-171.0,157.0,211.0,8.0,6.0,54.0,Envolvente global F1; no cota de corte ni tolerancia
+06.29,06 | Cubetas extraíbles,Riel de rodadura B,36.0,54.0,-199.5,223.5,109.0,123.0,18.0,423.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+06.30,06 | Cubetas extraíbles,Retén trasero B,35.5,54.5,190.5,205.5,131.0,153.0,19.0,15.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
+06.31,06 | Cubetas extraíbles,Riel de rodadura B.001,202.0,220.0,-199.5,223.5,109.0,123.0,18.0,423.0,14.0,Envolvente global F1; no cota de corte ni tolerancia
+06.32,06 | Cubetas extraíbles,Retén trasero B.001,201.5,220.5,190.5,205.5,131.0,153.0,19.0,15.0,22.0,Envolvente global F1; no cota de corte ni tolerancia
