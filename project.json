@@ -3,7 +3,7 @@
   "revision": {
     "design": "V4",
     "model": "R13",
-    "weights_included": false,
+    "weights_included": true,
     "raw_images_included": false,
     "hardware_validated": false
   },
@@ -17,7 +17,9 @@
       "inorganico",
       "retener"
     ],
-    "source": "evidence/Metricas_R13.json"
+    "source": "evidence/Metricas_R13.json",
+    "checkpoint": "src/IA_clasificadora_R13.pt",
+    "checkpoint_sha256": "ca01ca5b65e387638b74a0a20fab4db5cd3e96205f5244124bcff1de366c1516"
   },
   "data": {
     "train": 23122,

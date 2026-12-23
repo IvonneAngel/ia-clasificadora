@@ -20,6 +20,6 @@ Este documento permite que una persona o un programa encuentre el origen de cada
 | Intersecciones de malla y visibilidad | evidence/auditoria_digital_V4.json | design/auditar_movimiento.py en Blender |
 | Identidad del checkpoint R13 | evidence/Auditoria_manifiestos_R13.json | analysis/comprobar_modelo.py con checkpoint autorizado |
 
-No confundir las métricas de validación con la exactitud de prueba; ni las decisiones de software con una separación física realizada. El registro de entrenamiento no constituye una repetición independiente. Sin los pesos y las imágenes fuente no se puede reproducir de extremo a extremo el entrenamiento R13.
+No confundir las métricas de validación con la exactitud de prueba; ni las decisiones de software con una separación física realizada. El registro de entrenamiento no constituye una repetición independiente. Aunque el checkpoint R13 está incluido, sin los pesos iniciales R12 y las imágenes fuente no se puede reproducir de extremo a extremo el entrenamiento R13.
 
 El resumen de resultados y el programa de gráficas excluyen los subconjuntos solapados de AlphaTrash en las sumas globales y los conservan por separado en la evaluación específica.

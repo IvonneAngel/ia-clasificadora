@@ -8,7 +8,7 @@ The project has made significant progress in classifier development and digital 
 
 The initial concept of four classes and four compartments with 320 images to collect was superseded by this later design iteration: two physical bins, three decisions and a larger collection from external datasets.
 
-See the editable Blender file, the five newly rendered views, training and inference source, and aggregate evaluation records. Source photographs and model weights are intentionally excluded until redistribution rights are reviewed. The demo requires the authorized local R13 checkpoint; reproducing training also requires separately prepared data and R12 weights. No working R13 firmware is included.
+See the editable Blender file, the five newly rendered views, training and inference source, and aggregate evaluation records. Source photographs are not redistributed. The exact [R13 checkpoint](src/IA_clasificadora_R13.pt) is included, so the demo needs no additional weights; reproducing training also requires separately prepared data and R12 weights. No working R13 firmware is included.
 
 ![V4 prototype](renders/01_tres_cuartos.png)
 

@@ -1,10 +1,10 @@
 {
-  "description": "Huellas de archivos distribuidos. No incluye imágenes fuente ni pesos; no sustituye validación experimental.",
+  "description": "Huellas de los archivos distribuidos, incluido el checkpoint R13. No incluye imágenes fuente ni manifiestos individuales; no sustituye validación experimental.",
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 85,
-      "sha256": "e92c7b779c76fd23463ca4d59318fff4230b2c4cf6514532d7eb1a3003874e7b"
+      "bytes": 114,
+      "sha256": "7a6e1ff4bed47781b4f8d41b4fbcdc89802427ec6aed0e82ebf090d287740710"
     },
     {
       "path": "CITATION.cff",
@@ -18,13 +18,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 3106,
-      "sha256": "dad109ea7819cf20e46b58d9e58ac1e56d1899d0cdfa887124367be0af727a56"
+      "bytes": 3097,
+      "sha256": "5a4d016b81f56604cd50dcc6f5f72ff5a60904783a4d87f3586924c09f1adf63"
     },
     {
       "path": "README.md",
-      "bytes": 7461,
-      "sha256": "91af5c9234b2adc36e937cda8583730406c1c8d3f41a1ddef2bbb9affbdcb3ec"
+      "bytes": 7576,
+      "sha256": "0b525a016ea03052e90667b4ef45ad4367455661fc44b5924d04eed0e0dcf2f2"
     },
     {
       "path": "analysis/README.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "docs/FUENTES_Y_LICENCIAS.md",
-      "bytes": 1374,
-      "sha256": "4256d1527f904214eaf684957c1a6100b1e810200e4fb68fb414bfc512dd739d"
+      "bytes": 1661,
+      "sha256": "31d245ccea7ebb28759be2d93ba8f7ceb46e93dd8865d9e0866a7a97101ceed0"
     },
     {
       "path": "docs/Ficha_tecnica.pdf",
@@ -153,13 +153,13 @@
     },
     {
       "path": "docs/MAPEO_EVIDENCIA.md",
-      "bytes": 2470,
-      "sha256": "a67d4379cc9862b6b742a91e8be9f3ecc2b5c6092f0fa3518a96bab733d0362f"
+      "bytes": 2525,
+      "sha256": "35244bebd19b22306ab20d90851583c63547db58badef941f69bc133126ee652"
     },
     {
       "path": "docs/PUBLICACION.md",
-      "bytes": 1116,
-      "sha256": "fdfe9785f8f83b29d3faf86cd75a6c8adc214bd1f981c7eb555ce908503d3702"
+      "bytes": 1236,
+      "sha256": "8b28d33746fc6b78f829048a5511cda442dc64e9b973748018116a7b45b91164"
     },
     {
       "path": "docs/Plano_arquitectonico_V4.pdf",
@@ -168,13 +168,13 @@
     },
     {
       "path": "docs/REPRODUCIBILIDAD.md",
-      "bytes": 6154,
-      "sha256": "b6838376ad2ea83cf4c9e1bf65aa9fa0900f43c7146e6c5b812e4f183e4173a9"
+      "bytes": 6159,
+      "sha256": "818651a3a5180ae16a4c19ee6cc841cec38d6569d7f229d3ae07bc2f9983c2d8"
     },
     {
       "path": "docs/TARJETA_MODELO.md",
-      "bytes": 2276,
-      "sha256": "ae7b94a867624a91a76696715b4c2b1df7e17cc482e1e260a787bc41d9b408d8"
+      "bytes": 2287,
+      "sha256": "24f1130227f674f99c760a2b50f884635abcda5c076750d4749a39ab0b03e8ec"
     },
     {
       "path": "docs/VERIFICACION_DIGITAL.md",
@@ -373,8 +373,8 @@
     },
     {
       "path": "project.json",
-      "bytes": 2446,
-      "sha256": "6848f9eb70b5892bd4727ec3c4a0ca06beaae2d480243cb2e02de6f45df89f8c"
+      "bytes": 2587,
+      "sha256": "71a5e97495852b1019321a9ddf4e89d1a66f84c21c2d464b86f1892aaaae0f64"
     },
     {
       "path": "renders/01_tres_cuartos.png",
@@ -405,6 +405,11 @@
       "path": "requirements.txt",
       "bytes": 43,
       "sha256": "eaf32b8276ca70adc4418955a7ac0cbb5afcad1af9e14694274e5351ff0c9b33"
+    },
+    {
+      "path": "src/IA_clasificadora_R13.pt",
+      "bytes": 192603,
+      "sha256": "ca01ca5b65e387638b74a0a20fab4db5cd3e96205f5244124bcff1de366c1516"
     },
     {
       "path": "src/demo_R13.py",

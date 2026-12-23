@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 *.pt
+!src/IA_clasificadora_R13.pt
 *.pth
 *.npy
 *.ndjson

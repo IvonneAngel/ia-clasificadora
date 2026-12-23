@@ -27,12 +27,12 @@ La salida debe coincidir con el JSON agregado. Este procedimiento audita metadat
 ```sh
 python -m pip install -r requirements.txt
 python analysis/comprobar_modelo.py
-python analysis/comprobar_modelo.py --checkpoint /ruta/IA_clasificadora_R13.pt
+python analysis/comprobar_modelo.py --checkpoint src/IA_clasificadora_R13.pt
 ```
 
 La primera prueba verifica estructura y retención de imágenes sintéticas sin luz; la segunda comprueba también la identidad exacta del checkpoint con su huella, lo carga estrictamente y repite la prueba. No implica una medición de exactitud. Se ejecutaron ambas rutas de carga con el checkpoint original y PyTorch 2.7.0+cpu, y se añadieron pruebas de preprocesamiento, determinismo, retención y latencia de software. Véase el [informe de verificación](VERIFICACION_DIGITAL.md).
 
-Para la demostración de una imagen nueva, colocar el peso R13 autorizado en `src/IA_clasificadora_R13.pt` y ejecutar:
+Para la demostración de una imagen nueva, utilizar el checkpoint R13 incluido en `src/IA_clasificadora_R13.pt` y ejecutar:
 
 ```sh
 python src/demo_R13.py imagen.jpg
@@ -45,8 +45,8 @@ La salida es exclusivamente una decisión en software, sin actuadores.
 Se descargó el dataset de UCI y se reconstruyó la partición test original verificando hashes de 357 imágenes. Las tres matrices fueron idénticas a las archivadas. Si se dispone del ZIP del dataset oficial, del paquete privado con el manifiesto y del checkpoint:
 
 ```sh
-python analysis/repetir_realwaste.py --source-zip realwaste.zip --manifest-zip "IA clasificadora R13.zip" --checkpoint /ruta/IA_clasificadora_R13.pt
-python analysis/pruebas_modelo_cpu.py --checkpoint /ruta/IA_clasificadora_R13.pt
+python analysis/repetir_realwaste.py --source-zip realwaste.zip --manifest-zip "IA clasificadora R13.zip" --checkpoint src/IA_clasificadora_R13.pt
+python analysis/pruebas_modelo_cpu.py --checkpoint src/IA_clasificadora_R13.pt
 ```
 
 No se necesita redistribuir las fotos. La evaluación completa sigue condicionada a recuperar las otras fuentes.
@@ -62,7 +62,7 @@ Material original requerido, en la carpeta `src/`:
 - `r8/Prueba_focal_R8.json`: anotaciones originales para la evaluación de cáscaras de plátano.
 - Para la evaluación externa: `uc_eval.ndjson` y fotos autorizadas bajo `uc/`.
 
-Las matrices preparadas, los pesos R12, la anotación R8 y las fotos originales no están en el paquete público. Los manifiestos originales y el checkpoint R13 sí se conservan en el paquete privado entregado al equipo; su publicación depende de los derechos sobre las fuentes. El repositorio incluye `expand.py` y `thai_replay.py` para la expansión y revisión de registros cuando estén disponibles las entradas originales, pero no reconstruye todos los datasets desde cero.
+Las matrices preparadas, los pesos R12, la anotación R8 y las fotos originales no están en el paquete público. Los manifiestos originales se conservan en el paquete privado entregado al equipo; no se redistribuyen. El checkpoint R13 original también se incluye en este repositorio. El repositorio incluye `expand.py` y `thai_replay.py` para la expansión y revisión de registros cuando estén disponibles las entradas originales, pero no reconstruye todos los datasets desde cero.
 
 En una copia de trabajo con todas las dependencias y activos autorizados:
 

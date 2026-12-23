@@ -15,7 +15,7 @@ Las cifras se obtienen sumando los grupos disjuntos de Metricas_R13.json, sin co
 
 La distribución de datos está fuertemente desbalanceada y estas pruebas no son un sustituto de un ensayo en el producto físico. R13 no se instaló como controlador de compuerta. Faltan mediciones de inferencia en ESP32, validación de atascos, protección contra pellizcos y retorno seguro ante fallos.
 
-Los datos individuales, el checkpoint y firmware quedan fuera de esta publicación preliminar. Los resultados originales se conservan en evidence/.
+El checkpoint R13 está incluido; los datos individuales y el firmware quedan fuera de esta publicación. Los resultados originales se conservan en evidence/.
 
 ## Repetición de la evaluación
 

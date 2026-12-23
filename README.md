@@ -24,7 +24,7 @@ La propuesta inicial de cuatro clases y cuatro depósitos con 320 fotografías p
 - `evidence/`: métricas, matrices de confusión y auditorías agregadas.
 - `docs/`: ficha técnica, tarjeta del modelo y procedencia de datos.
 
-Los pesos y las fotografías de terceros no están incluidos en este paquete de publicación preliminar. La demostración de inferencia requiere un checkpoint R13 local autorizado. Reproducir el entrenamiento requiere adicionalmente los datos preparados y pesos de R12; el repositorio por sí solo no reconstruye el conjunto completo. No incluye firmware operativo de la revisión R13.
+El [checkpoint R13 original](src/IA_clasificadora_R13.pt) está incluido y permite ejecutar la demostración de inferencia sin descargar pesos adicionales. No se redistribuyen fotografías de terceros. Para verificar la identidad del archivo, consulte su SHA-256 en la auditoría de manifiestos. Reproducir el entrenamiento requiere adicionalmente los datos preparados y pesos de R12; el repositorio por sí solo no reconstruye el conjunto completo. No incluye firmware operativo de la revisión R13.
 
 ![Puerta de servicio abierta](renders/04_depositos.png)
 
