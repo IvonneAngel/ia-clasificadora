@@ -18,13 +18,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 3323,
-      "sha256": "75ab61d3875408faebe6746d767f90c678e80e5741aaa76faa8c516e6d0c9381"
+      "bytes": 4314,
+      "sha256": "ec1a3381632387ff034165c32956e20ab8f130282cf2910cdb4a6566b3c0f582"
     },
     {
       "path": "README.md",
-      "bytes": 7956,
-      "sha256": "f18fc54d1f16739f9ef9724dcd959ef0729899cd8ee405dc4e81b9519466da9e"
+      "bytes": 9200,
+      "sha256": "a98192a61badca23c48978544f8290a454de8ca7c73f830b154452df81b37620"
     },
     {
       "path": "analysis/README.md",
@@ -463,8 +463,8 @@
     },
     {
       "path": "project.json",
-      "bytes": 3080,
-      "sha256": "cf7bb3b8fc7ea4c6a1e1c670d45ece7825a3293409572cd2b34789b0bff14ee9"
+      "bytes": 3929,
+      "sha256": "c48af96f457b1a2aa8a1a281d0b60ec80e696f76db62c55c935a2163445656c3"
     },
     {
       "path": "renders/01_tres_cuartos.png",

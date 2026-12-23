@@ -81,7 +81,15 @@
       "Medir inferencia e integración en hardware objetivo",
       "Validar mecanismo físico con protocolo de pruebas"
     ],
-    "r13_actual_change": "Adaptación de capas de salida; encoder congelado. Optimización de kernels pendiente."
+    "r13_actual_change": "Adaptación de capas de salida; encoder congelado. Optimización de kernels pendiente.",
+    "current_priority": "Optimización significativa del reconocimiento, preprocesamiento, filtros convolucionales y arquitectura; pruebas controladas y reproducibles dentro del alcance estudiantil.",
+    "future_research": {
+      "technique": "Aumento de datos sintéticos (synthetic data augmentation)",
+      "status": "Propuesto; no aplicado al entrenamiento R13",
+      "generator_selection": "Solo modelos generativos cuyas licencias y condiciones permitan utilizar resultados para entrenar otros modelos; sin proveedor seleccionado.",
+      "evaluation": "Comparación controlada de datos reales frente a datos reales + sintéticos. Imágenes sintéticas identificadas y restringidas a entrenamiento; validación y pruebas exclusivamente con fotografías reales independientes.",
+      "reference": "https://arxiv.org/abs/2304.08466"
+    }
   },
   "license": "MIT",
   "third_party_licenses": "docs/FUENTES_Y_LICENCIAS.md"
