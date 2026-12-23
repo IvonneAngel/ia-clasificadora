@@ -20,3 +20,5 @@ El checkpoint R13 está incluido; los datos individuales y el firmware quedan fu
 ## Repetición de la evaluación
 
 En la revisión del 23/12/2026 se ejecutaron las 357 imágenes de prueba originales de RealWaste, descargadas de UCI y verificadas por SHA-256, con el checkpoint R13 original. Las matrices y recuentos de las tres condiciones coincidieron exactamente. No se repitió el conjunto completo ni el entrenamiento. Véase [VERIFICACION_DIGITAL.md](VERIFICACION_DIGITAL.md).
+
+La [simulación de adquisición QVGA/JPEG](SIMULACION_ESP32_CAM.md) identifica una caída de cobertura en orgánicos y un candidato de recorte central que debe validarse con la cámara física. No se han cambiado los pesos ni instalado firmware.

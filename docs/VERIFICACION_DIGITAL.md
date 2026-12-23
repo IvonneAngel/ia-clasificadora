@@ -101,3 +101,7 @@ No se ha fabricado, energizado ni certificado el prototipo. Las pruebas realizad
 ## 4. Convenciones de documentación
 
 La presentación de los planos se revisó a partir de las guías de organización, escalas, notas y cajetines del [Instituto Real de Arquitectura de Canadá (RAIC)](https://chop.raic.ca/appendix-d-drawings) y la [plantilla de dibujo de la Universidad de Houston](https://www.pos.uh.edu/facilities-planning-construction/vendor-resources/cad-standards/pdf-24-inch-x-36-inch.pdf). Se adaptó su lógica de identificación, marco, cotas y organización al formato A3. No se afirma conformidad con una normativa profesional ni se usa ningún sello de certificación.
+
+## 5. Simulación posterior del flujo de cámara
+
+Se incorporó una simulación de fotogramas QVGA/JPEG en CPU, con 357 fotografías reales verificadas y dos métodos de preprocesamiento; se documentan resultados y límites en [SIMULACION_ESP32_CAM.md](SIMULACION_ESP32_CAM.md). No modifica la auditoría anterior ni sustituye los ensayos físicos.

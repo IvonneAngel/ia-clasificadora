@@ -1,5 +1,5 @@
 {
-  "description": "Huellas de los archivos distribuidos, incluido el checkpoint R13. No incluye imágenes fuente ni manifiestos individuales; no sustituye validación experimental.",
+  "description": "Huellas de archivos distribuidos, incluido checkpoint R13 e índices públicos de RealWaste. No incluye fotos ni manifiestos completos de datasets.",
   "files": [
     {
       "path": ".gitignore",
@@ -18,18 +18,23 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 3097,
-      "sha256": "5a4d016b81f56604cd50dcc6f5f72ff5a60904783a4d87f3586924c09f1adf63"
+      "bytes": 3323,
+      "sha256": "75ab61d3875408faebe6746d767f90c678e80e5741aaa76faa8c516e6d0c9381"
     },
     {
       "path": "README.md",
-      "bytes": 7576,
-      "sha256": "0b525a016ea03052e90667b4ef45ad4367455661fc44b5924d04eed0e0dcf2f2"
+      "bytes": 7956,
+      "sha256": "f18fc54d1f16739f9ef9724dcd959ef0729899cd8ee405dc4e81b9519466da9e"
     },
     {
       "path": "analysis/README.md",
       "bytes": 2328,
       "sha256": "4f5a9874b077cedb47523da88a13fa00d7c1f72b2985646f5645a76e9dc0012e"
+    },
+    {
+      "path": "analysis/ablacion_preprocesamiento_camara.py",
+      "bytes": 2745,
+      "sha256": "4ae649a835b683cc935ab606e85289c071714614664e6699a94b94d54ec90030"
     },
     {
       "path": "analysis/auditar_manifiestos.py",
@@ -40,6 +45,16 @@
       "path": "analysis/comprobar_modelo.py",
       "bytes": 1425,
       "sha256": "5102f27246e6fd35ae0d4db5ed943f0f4579aa80d5c885e3d835ace117535737"
+    },
+    {
+      "path": "analysis/grafica_recorte_camara.py",
+      "bytes": 2089,
+      "sha256": "faa99aeee6530082a4eaeb44d81734c6839a57dca9dea0af71fe309f2ea3b3ef"
+    },
+    {
+      "path": "analysis/grafica_simulacion_camara.py",
+      "bytes": 2368,
+      "sha256": "69a52e3afa5a274c03cd2a467e39cdede3e1f3c75eac8ab80986a11322a66f1e"
     },
     {
       "path": "analysis/graficas.py",
@@ -53,8 +68,8 @@
     },
     {
       "path": "analysis/repetir_realwaste.py",
-      "bytes": 3060,
-      "sha256": "3e0894d59177fe18d911443386eaf773fcad747dc947ba0a0df79603131afb61"
+      "bytes": 3306,
+      "sha256": "d841eb7f0c7f150d67f5db651b0a383f22f96f177df34e22aab9cde27fecc0e2"
     },
     {
       "path": "analysis/requirements.txt",
@@ -62,9 +77,14 @@
       "sha256": "5c81b896364e934a3f3615af5bc45ee91b97ca56e67e800bb83365b14e47f3a8"
     },
     {
+      "path": "analysis/simular_esp32_cam.py",
+      "bytes": 8953,
+      "sha256": "0d62b6eed73a4a805bbaeec825ad8c66272269cf49caa1e56a8b2c7bf403eb1a"
+    },
+    {
       "path": "analysis/verificar_evidencia.py",
-      "bytes": 1568,
-      "sha256": "9ea7787ca548720a6acc327cc5cf3ad2b4c32d607bd2f3d44f9772c7b50011d9"
+      "bytes": 2893,
+      "sha256": "f9459cd6f35edad0e28893dddd88cf9ac79654e86fc0bf6a3dbe4d4436b5abcc"
     },
     {
       "path": "assets/fonts/IBMPlexSans_400Regular.ttf",
@@ -143,8 +163,8 @@
     },
     {
       "path": "docs/FUENTES_Y_LICENCIAS.md",
-      "bytes": 1661,
-      "sha256": "31d245ccea7ebb28759be2d93ba8f7ceb46e93dd8865d9e0866a7a97101ceed0"
+      "bytes": 2118,
+      "sha256": "f94ff5c7559b8b395c58815ac8446ef98d9506ca2d1e18f1855830fea9d20ffb"
     },
     {
       "path": "docs/Ficha_tecnica.pdf",
@@ -153,13 +173,13 @@
     },
     {
       "path": "docs/MAPEO_EVIDENCIA.md",
-      "bytes": 2525,
-      "sha256": "35244bebd19b22306ab20d90851583c63547db58badef941f69bc133126ee652"
+      "bytes": 2870,
+      "sha256": "f5da2c621b374cbcd5f0785fe88d6cbd17cbc818b22b690721e6d612ccd12c7d"
     },
     {
       "path": "docs/PUBLICACION.md",
-      "bytes": 1236,
-      "sha256": "8b28d33746fc6b78f829048a5511cda442dc64e9b973748018116a7b45b91164"
+      "bytes": 1370,
+      "sha256": "23fe12d96f71d25c0d81e846bb1b21b25e431c5950567a030212c12c058591d1"
     },
     {
       "path": "docs/Plano_arquitectonico_V4.pdf",
@@ -168,18 +188,23 @@
     },
     {
       "path": "docs/REPRODUCIBILIDAD.md",
-      "bytes": 6159,
-      "sha256": "818651a3a5180ae16a4c19ee6cc841cec38d6569d7f229d3ae07bc2f9983c2d8"
+      "bytes": 6909,
+      "sha256": "21b8522344f21c7724b638f7e7f40825617a47ea249eef25c719c600db70de2d"
+    },
+    {
+      "path": "docs/SIMULACION_ESP32_CAM.md",
+      "bytes": 9477,
+      "sha256": "31b9aee0b9dc6fdaf2372958aa2fa166bec0d79641db563b81ffe2dcee6bd0d8"
     },
     {
       "path": "docs/TARJETA_MODELO.md",
-      "bytes": 2287,
-      "sha256": "24f1130227f674f99c760a2b50f884635abcda5c076750d4749a39ab0b03e8ec"
+      "bytes": 2534,
+      "sha256": "27904f4530c0c8b290e1bac6bf0154edeadec9dc560e8b335cab7efcf086a8c2"
     },
     {
       "path": "docs/VERIFICACION_DIGITAL.md",
-      "bytes": 8884,
-      "sha256": "8e0d1df8bd814f7cbf532f324fd6a2d943683ae01674011abf9153aa16299f67"
+      "bytes": 9234,
+      "sha256": "0d7d69d125fdb0b437e0ad3c8b7903e255e3510fba75bc7cfa4214cad73afe73"
     },
     {
       "path": "evidence/Auditoria_manifiestos_R13.json",
@@ -197,19 +222,34 @@
       "sha256": "b57936dd13640822fa8224f0dcf5b5f00df3c2e6201d30217a89692b7551522b"
     },
     {
+      "path": "evidence/RealWaste_test_index.csv",
+      "bytes": 42048,
+      "sha256": "dc4683bd652134193c43f7f8593c11f6421fc032fc6ffae750a1db8656337291"
+    },
+    {
+      "path": "evidence/RealWaste_val_index.csv",
+      "bytes": 42754,
+      "sha256": "9a2ea77c24b7ad52fab21defa7c8b1105e42050853783933f2e38b3cf8bab2fa"
+    },
+    {
       "path": "evidence/Resumen_pruebas.json",
       "bytes": 898,
       "sha256": "90f6c7035f06fa65dd26af9ede7098b7269fad8da09a005381f22e8277b3222b"
     },
     {
       "path": "evidence/SHA256SUMS.txt",
-      "bytes": 1263,
-      "sha256": "e5153eaf0d85446ad941b528f50bb98f99fed57c812672838c8082a5946d538a"
+      "bytes": 2009,
+      "sha256": "7dcb3e7090c0b18a9a6eaed24d2c549d9fe5c1eb504296ea8cca8363db8bba6c"
     },
     {
       "path": "evidence/Seleccion_R13.json",
       "bytes": 201,
       "sha256": "1e961b9acfe15b07e0ded0efd49f2961216ac866e60ba4744efe35ca95bbc411"
+    },
+    {
+      "path": "evidence/ablacion_preprocesamiento_camara.json",
+      "bytes": 1857,
+      "sha256": "ad352c720fe5f861190e5daf167bf18c1beb0e65635ce660d5f1b6960864b44b"
     },
     {
       "path": "evidence/auditoria_digital_V4.json",
@@ -332,6 +372,36 @@
       "sha256": "90053532a77c901651b08f41d60217270fa4917e69f2ff6eff78afb4febe7cff"
     },
     {
+      "path": "evidence/figures/07_simulacion_camara.pdf",
+      "bytes": 16691,
+      "sha256": "c76895abef6a8ad29944da356359936bafe876ae2a51e97e0709a8fce9f53b74"
+    },
+    {
+      "path": "evidence/figures/07_simulacion_camara.png",
+      "bytes": 203920,
+      "sha256": "8867c41142ea91ae0c112283b05809624237c7c49ca3b30a196f74524abaf1cc"
+    },
+    {
+      "path": "evidence/figures/07_simulacion_camara.svg",
+      "bytes": 77819,
+      "sha256": "3ffdb61932ee2906a80e7d59c80bfaa07de746898584002b5ec51e6f0cd9e791"
+    },
+    {
+      "path": "evidence/figures/08_recorte_camara.pdf",
+      "bytes": 16510,
+      "sha256": "821eec960101156c3f23b0f14e980910458c64a4ba09ce858d9b8b90be5c66be"
+    },
+    {
+      "path": "evidence/figures/08_recorte_camara.png",
+      "bytes": 193191,
+      "sha256": "c2de4694eaa8bae034cea978393a1e0f0031d2497166a8575b7ac5ddab33c324"
+    },
+    {
+      "path": "evidence/figures/08_recorte_camara.svg",
+      "bytes": 79326,
+      "sha256": "0e41d88f9aab2493a16b17c9612763ad9bb6a989802d3a1c46596926bdcc7cd2"
+    },
+    {
       "path": "evidence/gd_audit.json",
       "bytes": 353,
       "sha256": "0504049fab9dc043ff977828c59ed5744a3ccd1eb36f41e0a156cde077f10187"
@@ -372,9 +442,29 @@
       "sha256": "f98dddd6b8ebec25a45803a60f19abfb48685867bcae7f2639ee1f4e096b1246"
     },
     {
+      "path": "evidence/simulacion_ESP32_CAM_R13.csv",
+      "bytes": 1000,
+      "sha256": "6d297eed6160c609787b810f5d5f9af58159b2709111e6cbd2fc728f074d0107"
+    },
+    {
+      "path": "evidence/simulacion_ESP32_CAM_R13.json",
+      "bytes": 11326,
+      "sha256": "8024ece5f5e8e262101486b6f797a53cb97648eb74c3fc965a96d7d4180a3444"
+    },
+    {
+      "path": "evidence/simulacion_ESP32_CAM_R13_recorte.csv",
+      "bytes": 968,
+      "sha256": "ec4982a6a6b0af832efb3f40b53682a580e124a80251bea67903f6201627a7c5"
+    },
+    {
+      "path": "evidence/simulacion_ESP32_CAM_R13_recorte.json",
+      "bytes": 11303,
+      "sha256": "6915722d980849d4c07c2e12780a880ef868e5a3e95b9a79612c0bc45eeaefda"
+    },
+    {
       "path": "project.json",
-      "bytes": 2587,
-      "sha256": "71a5e97495852b1019321a9ddf4e89d1a66f84c21c2d464b86f1892aaaae0f64"
+      "bytes": 3080,
+      "sha256": "cf7bb3b8fc7ea4c6a1e1c670d45ece7825a3293409572cd2b34789b0bff14ee9"
     },
     {
       "path": "renders/01_tres_cuartos.png",

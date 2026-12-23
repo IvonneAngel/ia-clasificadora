@@ -49,6 +49,10 @@ En luz normal, R13 envió el 55.5% de las imágenes a un destino; el 92.88% de e
 
 [Informe de verificación completo](docs/VERIFICACION_DIGITAL.md) · [Guía de reproducción](docs/REPRODUCIBILIDAD.md)
 
+## Simulación previa a la integración de la cámara
+
+Se simuló el flujo QVGA/JPEG utilizando fotos originales de RealWaste y el checkpoint R13. La [simulación de adquisición ESP32-CAM](docs/SIMULACION_ESP32_CAM.md) documenta los escenarios, tiempos de software en CPU, errores, retenciones y la comparación de preprocesamientos. No sustituye un ensayo en la placa física.
+
 ## Evidencia gráfica y planos
 
 [Plano arquitectónico V4 de 19 láminas A3](docs/Plano_arquitectonico_V4.pdf). Contiene alzados, planta, sección longitudinal, despiece de seis conjuntos, 12 piezas en tres vistas, cotas, instrucciones de ensamble, arquitectura funcional eléctrica y protocolo de pruebas y verificación digital. [Registro dimensional de 164 mallas](design/registro_piezas_v4.csv). No es un plano certificado para fabricación.

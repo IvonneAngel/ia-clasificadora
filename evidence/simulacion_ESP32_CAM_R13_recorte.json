@@ -1,0 +1,576 @@
+{
+  "scope": "Simulacion software del flujo de imagen QVGA/JPEG. No es emulacion ciclo a ciclo ni medicion de la ESP32-CAM, sensor OV2640, PSRAM, red o actuadores.",
+  "software": {
+    "python": "3.12.16",
+    "pytorch": "2.7.0+cpu",
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "machine": "x86_64",
+    "threads": 2
+  },
+  "source": "RealWaste, UCI (CC BY 4.0), DOI 10.24432/C5SS4G; 357 fotos test del manifiesto R13 verificadas individualmente por SHA-256.",
+  "checkpoint_sha256": "ca01ca5b65e387638b74a0a20fab4db5cd3e96205f5244124bcff1de366c1516",
+  "preprocessing": "center_square",
+  "unique_scenes": 357,
+  "frames_per_scene_condition": 3,
+  "total_frames": 6426,
+  "virtual_frame_period_ms": 100,
+  "virtual_fps": 10,
+  "temporal_rule": "Tres fotogramas de un mismo objeto deben coincidir para enviar. Política experimental, no firmware instalado. A 10 fps, el intervalo nominal entre primer y tercer fotograma sería 200 ms, sin contar captura ni procesamiento.",
+  "memory_math": {
+    "QVGA_RGB888_bytes": 230400,
+    "QVGA_RGB565_bytes": 153600,
+    "model_RGB96_CHW_uint8_bytes": 27648,
+    "model_weights_file_bytes": 192603,
+    "note": "Tamaños de buffers teóricos; no pico de memoria, no prueba de que el modelo PyTorch quepa o ejecute en ESP32."
+  },
+  "profiles": {
+    "normal": {
+      "profile": {
+        "gain": 1.0,
+        "quality": 82,
+        "blur": 0.0,
+        "noise": 0.0,
+        "shadow": false,
+        "degraded": false
+      },
+      "frame_metrics": {
+        "n": 1071,
+        "correct": 933,
+        "errors": 15,
+        "held": 123,
+        "matrix": [
+          [
+            271,
+            0,
+            32
+          ],
+          [
+            15,
+            662,
+            91
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.8851540616246498,
+        "conditional_error": 0.015822784810126583
+      },
+      "sequence_consensus": {
+        "n": 357,
+        "correct": 292,
+        "errors": 2,
+        "held": 63,
+        "matrix": [
+          [
+            83,
+            0,
+            18
+          ],
+          [
+            2,
+            209,
+            45
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.8235294117647058,
+        "conditional_error": 0.006802721088435374
+      },
+      "jpeg_bytes": {
+        "p50": 20341.0,
+        "p95": 32172.5,
+        "p99": 34031.1,
+        "max": 35719,
+        "min": 8555
+      },
+      "desktop_decode_preprocess_inference_ms": {
+        "p50": 3.7241,
+        "p95": 5.0716,
+        "p99": 8.12,
+        "max": 25.3713,
+        "min": 3.0527
+      },
+      "decode_rejected": 0,
+      "fault_decode_checks": {
+        "missing": 357,
+        "truncated": 357
+      }
+    },
+    "jpeg_intenso": {
+      "profile": {
+        "gain": 1.0,
+        "quality": 30,
+        "blur": 0.0,
+        "noise": 0.0,
+        "shadow": false,
+        "degraded": false
+      },
+      "frame_metrics": {
+        "n": 1071,
+        "correct": 927,
+        "errors": 17,
+        "held": 127,
+        "matrix": [
+          [
+            273,
+            0,
+            30
+          ],
+          [
+            17,
+            654,
+            97
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.8814192343604108,
+        "conditional_error": 0.018008474576271187
+      },
+      "sequence_consensus": {
+        "n": 357,
+        "correct": 288,
+        "errors": 3,
+        "held": 66,
+        "matrix": [
+          [
+            85,
+            0,
+            16
+          ],
+          [
+            3,
+            203,
+            50
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.8151260504201681,
+        "conditional_error": 0.010309278350515464
+      },
+      "jpeg_bytes": {
+        "p50": 7336.0,
+        "p95": 12168.0,
+        "p99": 13662.8,
+        "max": 14664,
+        "min": 3206
+      },
+      "desktop_decode_preprocess_inference_ms": {
+        "p50": 3.5588,
+        "p95": 4.8584,
+        "p99": 6.4215,
+        "max": 14.5001,
+        "min": 2.8928
+      },
+      "decode_rejected": 0,
+      "fault_decode_checks": {
+        "missing": 0,
+        "truncated": 0
+      }
+    },
+    "luz_atenuada": {
+      "profile": {
+        "gain": 0.38,
+        "quality": 72,
+        "blur": 0.0,
+        "noise": 3.0,
+        "shadow": false,
+        "degraded": true
+      },
+      "frame_metrics": {
+        "n": 1071,
+        "correct": 795,
+        "errors": 8,
+        "held": 268,
+        "matrix": [
+          [
+            190,
+            4,
+            109
+          ],
+          [
+            4,
+            605,
+            159
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.7497665732959851,
+        "conditional_error": 0.009962640099626401
+      },
+      "sequence_consensus": {
+        "n": 357,
+        "correct": 245,
+        "errors": 0,
+        "held": 112,
+        "matrix": [
+          [
+            57,
+            0,
+            44
+          ],
+          [
+            0,
+            188,
+            68
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.6862745098039216,
+        "conditional_error": 0.0
+      },
+      "jpeg_bytes": {
+        "p50": 8547.0,
+        "p95": 13489.5,
+        "p99": 14971.5,
+        "max": 16006,
+        "min": 4452
+      },
+      "desktop_decode_preprocess_inference_ms": {
+        "p50": 3.8831,
+        "p95": 5.6066,
+        "p99": 9.014,
+        "max": 56.0251,
+        "min": 2.8857
+      },
+      "decode_rejected": 0,
+      "fault_decode_checks": {
+        "missing": 0,
+        "truncated": 0
+      }
+    },
+    "sombra_lateral": {
+      "profile": {
+        "gain": 0.8,
+        "quality": 72,
+        "blur": 0.0,
+        "noise": 1.2,
+        "shadow": true,
+        "degraded": true
+      },
+      "frame_metrics": {
+        "n": 1071,
+        "correct": 811,
+        "errors": 8,
+        "held": 252,
+        "matrix": [
+          [
+            192,
+            2,
+            109
+          ],
+          [
+            6,
+            619,
+            143
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.7647058823529411,
+        "conditional_error": 0.009768009768009768
+      },
+      "sequence_consensus": {
+        "n": 357,
+        "correct": 249,
+        "errors": 0,
+        "held": 108,
+        "matrix": [
+          [
+            55,
+            0,
+            46
+          ],
+          [
+            0,
+            194,
+            62
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.6974789915966386,
+        "conditional_error": 0.0
+      },
+      "jpeg_bytes": {
+        "p50": 10282.0,
+        "p95": 16822.0,
+        "p99": 18324.4,
+        "max": 19575,
+        "min": 4698
+      },
+      "desktop_decode_preprocess_inference_ms": {
+        "p50": 4.0081,
+        "p95": 5.3369,
+        "p99": 8.6031,
+        "max": 46.5792,
+        "min": 3.025
+      },
+      "decode_rejected": 0,
+      "fault_decode_checks": {
+        "missing": 0,
+        "truncated": 0
+      }
+    },
+    "movimiento": {
+      "profile": {
+        "gain": 0.96,
+        "quality": 65,
+        "blur": 2.0,
+        "noise": 1.2,
+        "shadow": false,
+        "degraded": true
+      },
+      "frame_metrics": {
+        "n": 1071,
+        "correct": 798,
+        "errors": 25,
+        "held": 248,
+        "matrix": [
+          [
+            104,
+            25,
+            174
+          ],
+          [
+            0,
+            694,
+            74
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.7684407096171803,
+        "conditional_error": 0.030376670716889428
+      },
+      "sequence_consensus": {
+        "n": 357,
+        "correct": 248,
+        "errors": 4,
+        "held": 105,
+        "matrix": [
+          [
+            24,
+            4,
+            73
+          ],
+          [
+            0,
+            224,
+            32
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.7058823529411765,
+        "conditional_error": 0.015873015873015872
+      },
+      "jpeg_bytes": {
+        "p50": 4769.0,
+        "p95": 6816.0,
+        "p99": 7732.8,
+        "max": 8936,
+        "min": 3144
+      },
+      "desktop_decode_preprocess_inference_ms": {
+        "p50": 4.4909,
+        "p95": 6.3512,
+        "p99": 9.1035,
+        "max": 22.3539,
+        "min": 3.2499
+      },
+      "decode_rejected": 0,
+      "fault_decode_checks": {
+        "missing": 0,
+        "truncated": 0
+      }
+    },
+    "sin_luz": {
+      "profile": {
+        "gain": 0.0,
+        "quality": 70,
+        "blur": 0.0,
+        "noise": 0.0,
+        "shadow": false,
+        "degraded": true
+      },
+      "frame_metrics": {
+        "n": 1071,
+        "correct": 0,
+        "errors": 0,
+        "held": 1071,
+        "matrix": [
+          [
+            0,
+            0,
+            303
+          ],
+          [
+            0,
+            0,
+            768
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.0,
+        "conditional_error": null
+      },
+      "sequence_consensus": {
+        "n": 357,
+        "correct": 0,
+        "errors": 0,
+        "held": 357,
+        "matrix": [
+          [
+            0,
+            0,
+            101
+          ],
+          [
+            0,
+            0,
+            256
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.0,
+        "conditional_error": null
+      },
+      "jpeg_bytes": {
+        "p50": 1827.0,
+        "p95": 1827.0,
+        "p99": 1827.0,
+        "max": 1827,
+        "min": 1827
+      },
+      "desktop_decode_preprocess_inference_ms": {
+        "p50": 4.03,
+        "p95": 6.3086,
+        "p99": 10.1288,
+        "max": 48.292,
+        "min": 2.5938
+      },
+      "decode_rejected": 0,
+      "fault_decode_checks": {
+        "missing": 0,
+        "truncated": 0
+      }
+    }
+  },
+  "fault_controller_tests": [
+    {
+      "input": [
+        0,
+        0,
+        null
+      ],
+      "expected": 2,
+      "observed": 2
+    },
+    {
+      "input": [
+        1,
+        null,
+        1
+      ],
+      "expected": 2,
+      "observed": 2
+    },
+    {
+      "input": [
+        0,
+        2,
+        0
+      ],
+      "expected": 2,
+      "observed": 2
+    },
+    {
+      "input": [
+        0,
+        1,
+        0
+      ],
+      "expected": 2,
+      "observed": 2
+    },
+    {
+      "input": [
+        1,
+        1,
+        1
+      ],
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "input": [
+        2,
+        2,
+        2
+      ],
+      "expected": 2,
+      "observed": 2
+    },
+    {
+      "input": [
+        0,
+        0
+      ],
+      "expected": 2,
+      "observed": 2
+    }
+  ]
+}

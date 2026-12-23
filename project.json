@@ -55,7 +55,21 @@
     },
     "cpu_test": "evidence/pruebas_modelo_cpu_R13.json",
     "geometry_audit": "evidence/auditoria_digital_V4.json",
-    "physical_tests_status": "pending"
+    "physical_tests_status": "pending",
+    "camera_simulation": {
+      "scope": "desktop QVGA JPEG simulation; no physical hardware",
+      "unique_test_scenes": 357,
+      "validation_scenes": 363,
+      "frames_each_method": 6426,
+      "methods": [
+        "letterbox",
+        "center_square"
+      ],
+      "report": "docs/SIMULACION_ESP32_CAM.md",
+      "record": "evidence/simulacion_ESP32_CAM_R13.json",
+      "experimental_record": "evidence/simulacion_ESP32_CAM_R13_recorte.json",
+      "hardware_verified": false
+    }
   },
   "evidence_index": "docs/MAPEO_EVIDENCIA.md",
   "roadmap": {

@@ -21,3 +21,5 @@ The exact R13 checkpoint was executed under PyTorch CPU, and the archival test p
 ## License
 
 The team’s original work is released under the [MIT License](LICENSE). Third-party materials retain their own terms; see [publication scope](docs/PUBLICACION.md).
+
+A QVGA/JPEG camera-stream simulation using RealWaste photos and the original R13 checkpoint is documented in [the camera simulation report](docs/SIMULACION_ESP32_CAM.md). Desktop CPU measurements are not hardware benchmarks.

@@ -17,6 +17,8 @@ Este documento permite que una persona o un programa encuentre el origen de cada
 | Ausencia de hashes repetidos en manifiestos archivados | evidence/Auditoria_manifiestos_R13.json | analysis/auditar_manifiestos.py con ZIP autorizado |
 | Repetición real de 357 fotos | evidence/replica_RealWaste_R13.json | analysis/repetir_realwaste.py con fuentes autorizadas |
 | Pruebas ejecutadas de modelo CPU | evidence/pruebas_modelo_cpu_R13.json | analysis/pruebas_modelo_cpu.py con checkpoint |
+| Simulación previa a integración ESP32-CAM | evidence/simulacion_ESP32_CAM_R13.json y evidence/simulacion_ESP32_CAM_R13_recorte.json | analysis/simular_esp32_cam.py, con ZIP UCI e índices públicos |
+| Ablación de preprocesamiento de cámara | evidence/ablacion_preprocesamiento_camara.json | analysis/ablacion_preprocesamiento_camara.py |
 | Intersecciones de malla y visibilidad | evidence/auditoria_digital_V4.json | design/auditar_movimiento.py en Blender |
 | Identidad del checkpoint R13 | evidence/Auditoria_manifiestos_R13.json | analysis/comprobar_modelo.py con checkpoint autorizado |
 

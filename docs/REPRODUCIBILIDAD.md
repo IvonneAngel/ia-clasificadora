@@ -42,14 +42,27 @@ La salida es exclusivamente una decisión en software, sin actuadores.
 
 ## 3. Repetir el subconjunto RealWaste
 
-Se descargó el dataset de UCI y se reconstruyó la partición test original verificando hashes de 357 imágenes. Las tres matrices fueron idénticas a las archivadas. Si se dispone del ZIP del dataset oficial, del paquete privado con el manifiesto y del checkpoint:
+Se descargó el dataset de UCI y se reconstruyó la partición test original verificando hashes de 357 imágenes. Las tres matrices fueron idénticas a las archivadas. El índice de prueba RealWaste, con rutas públicas y hashes, se incluye bajo CC BY 4.0. Basta descargar el ZIP oficial de UCI; el checkpoint ya está incluido:
 
 ```sh
-python analysis/repetir_realwaste.py --source-zip realwaste.zip --manifest-zip "IA clasificadora R13.zip" --checkpoint src/IA_clasificadora_R13.pt
+python analysis/repetir_realwaste.py --source-zip realwaste.zip --checkpoint src/IA_clasificadora_R13.pt
 python analysis/pruebas_modelo_cpu.py --checkpoint src/IA_clasificadora_R13.pt
 ```
 
 No se necesita redistribuir las fotos. La evaluación completa sigue condicionada a recuperar las otras fuentes.
+
+### Simulación de fotogramas de cámara
+
+```sh
+python analysis/simular_esp32_cam.py --source-zip realwaste.zip
+python analysis/ablacion_preprocesamiento_camara.py --source-zip realwaste.zip
+python analysis/simular_esp32_cam.py --source-zip realwaste.zip --preprocessing center_square --out evidence/simulacion_ESP32_CAM_R13_recorte.json
+python analysis/grafica_simulacion_camara.py
+python analysis/grafica_recorte_camara.py
+```
+
+Cada simulación usa 357 escenas reales y produce 6,426 fotogramas QVGA/JPEG derivados; la ablación usa 363 fotos de validación distintas. Consulte [simulación de adquisición](SIMULACION_ESP32_CAM.md). Los tiempos de CPU de escritorio varían; no representan FPS ni latencia real de ESP32-CAM.
+
 
 ## 4. Repetir entrenamiento y evaluación originales
 

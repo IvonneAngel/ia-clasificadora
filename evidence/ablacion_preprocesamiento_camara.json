@@ -1,0 +1,107 @@
+{
+  "scope": "Ablación exploratoria en validación RealWaste. No selección definitiva ni reentrenamiento; no prueba física. JPEG codificado en escritorio.",
+  "n": 363,
+  "source": "RealWaste UCI CC BY 4.0 (DOI 10.24432/C5SS4G)",
+  "results": {
+    "original": {
+      "n": 363,
+      "correct": 323,
+      "errors": 9,
+      "held": 31,
+      "matrix": [
+        [
+          83,
+          6,
+          14
+        ],
+        [
+          3,
+          240,
+          17
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 0.9146005509641874,
+      "conditional_error": 0.02710843373493976
+    },
+    "qvga_letterbox": {
+      "n": 363,
+      "correct": 272,
+      "errors": 11,
+      "held": 80,
+      "matrix": [
+        [
+          34,
+          10,
+          59
+        ],
+        [
+          1,
+          238,
+          21
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 0.7796143250688705,
+      "conditional_error": 0.038869257950530034
+    },
+    "qvga_recorte_central": {
+      "n": 363,
+      "correct": 303,
+      "errors": 10,
+      "held": 50,
+      "matrix": [
+        [
+          84,
+          4,
+          15
+        ],
+        [
+          6,
+          219,
+          35
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 0.8622589531680441,
+      "conditional_error": 0.03194888178913738
+    },
+    "qvga_estiramiento": {
+      "n": 363,
+      "correct": 318,
+      "errors": 12,
+      "held": 33,
+      "matrix": [
+        [
+          83,
+          5,
+          15
+        ],
+        [
+          7,
+          235,
+          18
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 0.9090909090909091,
+      "conditional_error": 0.03636363636363636
+    }
+  }
+}

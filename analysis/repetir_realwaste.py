@@ -1,5 +1,5 @@
 """Repite la evaluación R13 del subconjunto RealWaste con fotos originales de UCI."""
-import argparse,io,json,zipfile,hashlib,sys
+import argparse,io,json,zipfile,hashlib,sys,csv
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -10,15 +10,19 @@ from r3train import make
 from r4train import listen
 from luz import safe_policy
 from train_r8 import metrics
-p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-zip',type=Path,required=True);p.add_argument('--manifest-zip',type=Path,required=True);p.add_argument('--checkpoint',type=Path,required=True);p.add_argument('--out',type=Path,default=R/'evidence/replica_RealWaste_R13.json');a=p.parse_args()
+p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-zip',type=Path,required=True);p.add_argument('--manifest-zip',type=Path,help='Paquete privado opcional; por defecto se usa el índice público RealWaste.');p.add_argument('--checkpoint',type=Path,required=True);p.add_argument('--out',type=Path,default=R/'evidence/replica_RealWaste_R13.json');a=p.parse_args()
 config(2);m=make().eval()
 audit=json.loads((R/'evidence/Auditoria_manifiestos_R13.json').read_text())
 assert hashlib.sha256(a.checkpoint.read_bytes()).hexdigest()==audit['checkpoint_sha256']
 m.load_state_dict(torch.load(a.checkpoint,weights_only=True,map_location='cpu'),strict=True)
-with zipfile.ZipFile(a.manifest_zip) as z:
- raw=z.read('real.ndjson')
- assert hashlib.sha256(raw).hexdigest()==audit['sources']['real']['sha256_manifest']
- entries=[r for r in map(json.loads,raw.splitlines()) if r['split']=='test']
+if a.manifest_zip:
+ with zipfile.ZipFile(a.manifest_zip) as z:
+  raw=z.read('real.ndjson')
+  assert hashlib.sha256(raw).hexdigest()==audit['sources']['real']['sha256_manifest']
+  entries=[r for r in map(json.loads,raw.splitlines()) if r['split']=='test']
+else:
+ with (R/'evidence/RealWaste_test_index.csv').open(newline='') as f:
+  entries=[dict(row,label=int(row['label'])) for row in csv.DictReader(f)]
 assert len(entries)==357
 images=[]
 with zipfile.ZipFile(a.source_zip) as z:
